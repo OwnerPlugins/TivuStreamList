@@ -1,5 +1,5 @@
 Playlist Health Check Report
-Generated: 2026-11-29 06:09 UTC
+Generated: 2026-11-30 06:50 UTC
 
 --- Details ---
 
@@ -265,8 +265,8 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Jonica Radio Tv | OK | EPG MISSING
 [OK] LaC News 24 | OK | EPG MISSING
 [OK] LaC OnAir | OK | EPG MISSING
-[DOWN] LaC Sat | DOWN | EPG MISSING
-[DOWN] LaC Tv Calabria | DOWN | EPG MISSING
+[OK] LaC Sat | OK | EPG MISSING
+[OK] LaC Tv Calabria | OK | EPG MISSING
 [OK] L'altro Corriere TV | OK | EPG MISSING
 [OK] Eccellenza Calabria | OK | EPG MISSING
 [OK] Matrix TV Italia | OK | EPG MISSING
@@ -353,7 +353,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] MadeinBO Radio Tv | OK | EPG MISSING
 [DOWN] Magazine TV | DOWN | EPG MISSING
 [OK] Radio Bruno | OK | EPG MISSING
-[DOWN] Rete8 | DOWN | EPG MISSING
+[OK] Rete8 | OK | EPG MISSING
 [OK] Radio Studio Delta TV | OK | EPG MISSING
 [OK] Telestense | OK | EPG MISSING
 [OK] Tele Romagna 24 | OK | EPG MISSING
@@ -366,8 +366,8 @@ Generated: 2026-11-29 06:09 UTC
 [OK] TRC Modena | OK | EPG MISSING
 [OK] TR Sport | OK | EPG MISSING
 [OK] Tv Qui Modena | OK | EPG MISSING
-[DOWN] Videoregione | DOWN | EPG MISSING
-[DOWN] Videoregione | DOWN | EPG MISSING
+[OK] Videoregione | OK | EPG MISSING
+[OK] Videoregione | OK | EPG MISSING
 [SKIP] === Friuli Venezia Giulia=== | Placeholder
 [OK] Rai 3 TGR Friuli-Venezia Giulia | OK | EPG MISSING
 [OK] Canale 6 | OK | EPG MISSING
@@ -499,7 +499,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] TSN | OK | EPG MISSING
 [OK] Tele Tutto | OK | EPG MISSING
 [OK] Tele Tutto 2 | OK | EPG MISSING
-[DOWN] Tele Tutto 24 | DOWN | EPG MISSING
+[OK] Tele Tutto 24 | OK | EPG MISSING
 [OK] Unica TV | OK | EPG MISSING
 [DOWN] Valenza TV | DOWN | EPG MISSING
 [OK] Video Brescia | OK | EPG MISSING
@@ -541,7 +541,7 @@ Generated: 2026-11-29 06:09 UTC
 [SKIP] === Piemonte=== | Placeholder
 [OK] Rai 3 TGR Piemonte | OK | EPG MISSING
 [OK] Giocabet TV | OK | EPG MISSING
-[OK] GRP VeraTV | OK | EPG MISSING
+[DOWN] GRP VeraTV | DOWN | EPG MISSING
 [OK] LOVE MUSIC | OK | EPG MISSING
 [OK] Motori TV | OK | EPG MISSING
 [OK] Onda Novara TV | OK | EPG MISSING
@@ -617,7 +617,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Rai 3 TGR Sicilia | OK | EPG MISSING
 [OK] ADN24 | OK | EPG MISSING
 [OK] Alpa uno | OK | EPG MISSING
-[DOWN] Bella Radio Tv | DOWN | EPG MISSING
+[OK] Bella Radio Tv | OK | EPG MISSING
 [OK] Canale 97 | OK | EPG MISSING
 [OK] Doc TV | OK | EPG MISSING
 [OK] Etna Espresso Channel | OK | EPG MISSING
@@ -941,7 +941,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] LRT Plius (1080p) [Geo-blocked] | OK | EPG MISSING
 [OK] Lucha Libre AAA | OK | EPG MISSING
 [DOWN] Lóverseny közvetítés (420p) | DOWN | EPG MISSING
-[OK] M-Net Sport (720p) | OK | EPG MISSING
+[DOWN] M-Net Sport (720p) | DOWN | EPG MISSING
 [OK] M4 Sport | OK | EPG MISSING
 [OK] MadeinBO TV | OK | EPG MISSING
 [DOWN] Match! Boets (576p) | DOWN | EPG MISSING
@@ -1113,7 +1113,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Talent TV (720p) | OK | EPG MISSING
 [OK] talkSPORT (1080p) | OK | EPG MISSING
 [DOWN] TDM Sports Ch. 93 (720p) | DOWN | EPG MISSING
-[OK] Tele Rebelde | OK | EPG MISSING
+[DOWN] Tele Rebelde | DOWN | EPG MISSING
 [DOWN] Teledeporte (1080p) | DOWN | EPG MISSING
 [OK] Teletrak (720p) | OK | EPG MISSING
 [DOWN] Ten Sports Pakistan | DOWN | EPG MISSING
@@ -1205,7 +1205,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] УТРК Спорт (480p) [Not 24/7] | OK | EPG MISSING
 [DOWN] Футбол (720p) | DOWN | EPG MISSING
 [OK] 山东体育 (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] 江苏体育 (576p) | OK | EPG MISSING
+[DOWN] 江苏体育 (576p) | DOWN | EPG MISSING
 [SKIP] --- NEWS ITALIA --- | Placeholder
 [OK] ---LAST UPDATE 23-11-2026 H. 04.55--- | OK | EPG MISSING
 [OK] Camera dei Deputati | OK | EPG MISSING
@@ -1434,7 +1434,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] GS TV | OK | EPG MISSING
 [OK] GTC News | OK | EPG MISSING
 [OK] Guarantee News | OK | EPG MISSING
-[OK] Guardian Talk Radio | OK | EPG MISSING
+[DOWN] Guardian Talk Radio | DOWN | EPG MISSING
 [OK] Haber Global | OK | EPG MISSING
 [OK] Haberturk TV | OK | EPG MISSING
 [DOWN] Haiti News Channel | DOWN | EPG MISSING
@@ -1519,7 +1519,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Nagaland TV | OK | EPG MISSING
 [OK] Nanduti | OK | EPG MISSING
 [OK] National Iranian Congress TV | OK | EPG MISSING
-[OK] NBC 2 | OK | EPG MISSING
+[DOWN] NBC 2 | DOWN | EPG MISSING
 [OK] NBC News NOW | OK | EPG MISSING
 [OK] NCTV | OK | EPG MISSING
 [OK] NDTV 24x7 | OK | EPG MISSING
@@ -1532,7 +1532,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] News 24 | OK | EPG MISSING
 [OK] News 24 | OK | EPG MISSING
 [OK] News 7 Tamil | OK | EPG MISSING
-[OK] News Central | OK | EPG MISSING
+[DOWN] News Central | DOWN | EPG MISSING
 [OK] News Daily 24 | OK | EPG MISSING
 [OK] News India 24x7 | OK | EPG MISSING
 [OK] News J | OK | EPG MISSING
@@ -1542,8 +1542,8 @@ Generated: 2026-11-29 06:09 UTC
 [OK] News One | OK | EPG MISSING
 [OK] News Tamil 24x7 | OK | EPG MISSING
 [DOWN] News1 | DOWN | EPG MISSING
-[OK] News12 Bronx | OK | EPG MISSING
-[DOWN] News12 Hudson Valley | DOWN | EPG MISSING
+[DOWN] News12 Bronx | DOWN | EPG MISSING
+[OK] News12 Hudson Valley | OK | EPG MISSING
 [OK] News12 Long Island | OK | EPG MISSING
 [OK] News12 New York | OK | EPG MISSING
 [OK] News18 Assam North-East | OK | EPG MISSING
@@ -1620,7 +1620,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] RCV TV | OK | EPG MISSING
 [OK] RDN | OK | EPG MISSING
 [OK] Real News Kerala | OK | EPG MISSING
-[OK] Realitatea TV | OK | EPG MISSING
+[DOWN] Realitatea TV | DOWN | EPG MISSING
 [OK] Record News | OK | EPG MISSING
 [OK] Red TV Lebanon | OK | EPG MISSING
 [OK] Red+ | OK | EPG MISSING
@@ -1634,18 +1634,18 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Rozana Spokesman | OK | EPG MISSING
 [DOWN] RPP TV | DOWN | EPG MISSING
 [OK] RSelvaTV | OK | EPG MISSING
-[OK] RT | OK | EPG MISSING
-[OK] RT Arabic | OK | EPG MISSING
-[OK] RT DE | OK | EPG MISSING
+[DOWN] RT | DOWN | EPG MISSING
+[DOWN] RT Arabic | DOWN | EPG MISSING
+[DOWN] RT DE | DOWN | EPG MISSING
 [OK] RT en Espanol | OK | EPG MISSING
 [OK] RT France | OK | EPG MISSING
-[OK] RT India | OK | EPG MISSING
+[DOWN] RT India | DOWN | EPG MISSING
 [OK] RTU | OK | EPG MISSING
-[OK] Rudaw TV | OK | EPG MISSING
+[DOWN] Rudaw TV | DOWN | EPG MISSING
 [OK] Russia-24 | OK | EPG MISSING
 [OK] SABC Lehae | OK | EPG MISSING
 [OK] SABC News | OK | EPG MISSING
-[OK] Sadhna Plus News | OK | EPG MISSING
+[DOWN] Sadhna Plus News | DOWN | EPG MISSING
 [OK] Sakshi TV | OK | EPG MISSING
 [OK] Salaam TV | OK | EPG MISSING
 [OK] Samay Kolkata | OK | EPG MISSING
@@ -1668,7 +1668,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Swadesh News | OK | EPG MISSING
 [OK] Swaraj Express SMBC | OK | EPG MISSING
 [OK] Swatantra TV | OK | EPG MISSING
-[DOWN] Syri | DOWN | EPG MISSING
+[OK] Syri | OK | EPG MISSING
 [OK] Syria TV | OK | EPG MISSING
 [OK] T News | OK | EPG MISSING
 [OK] TCM 10 HD | OK | EPG MISSING
@@ -1691,7 +1691,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Top Stories by Newsy | OK | EPG MISSING
 [DOWN] TRA 2 | DOWN | EPG MISSING
 [OK] Trailers EN | OK | EPG MISSING
-[OK] TRT | OK | EPG MISSING
+[DOWN] TRT | DOWN | EPG MISSING
 [OK] TRT Arabi | OK | EPG MISSING
 [OK] TRT Haber | OK | EPG MISSING
 [OK] TRT World | OK | EPG MISSING
@@ -1791,14 +1791,14 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Best of Dance TV | OK | EPG MISSING
 [OK] Bibel TV Musik | OK | EPG MISSING
 [OK] BIZ Music | OK | EPG MISSING
-[OK] BOKTV | OK | EPG MISSING
+[DOWN] BOKTV | DOWN | EPG MISSING
 [OK] BPX TV Radio | OK | EPG MISSING
 [OK] BTB Music | OK | EPG MISSING
 [DOWN] Cadena Elite | DOWN | EPG MISSING
 [OK] California Music Channel | OK | EPG MISSING
 [OK] Calimafm | OK | EPG MISSING
 [OK] Canal Clave | OK | EPG MISSING
-[DOWN] City Eden Meditation Music | DOWN | EPG MISSING
+[OK] City Eden Meditation Music | OK | EPG MISSING
 [OK] City TV | OK | EPG MISSING
 [OK] CKNO-FM | OK | EPG MISSING
 [OK] Clubbing TV France | OK | EPG MISSING
@@ -1839,7 +1839,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Fon Music | OK | EPG MISSING
 [OK] FTV | OK | EPG MISSING
 [OK] Fuego TV | OK | EPG MISSING
-[DOWN] FUSION TV | DOWN | EPG MISSING
+[OK] FUSION TV | OK | EPG MISSING
 [OK] GEM Mifa | OK | EPG MISSING
 [OK] GEM Mifa + | OK | EPG MISSING
 [DOWN] Gex TV | DOWN | EPG MISSING
@@ -1852,7 +1852,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] HMI PROMZ NEWS | OK | EPG MISSING
 [OK] Hype Visual Radio | OK | EPG MISSING
 [OK] Identite Tele Caraibes | OK | EPG MISSING
-[DOWN] Imagen FM 105.1 | DOWN | EPG MISSING
+[OK] Imagen FM 105.1 | OK | EPG MISSING
 [OK] Impact TV Dance | OK | EPG MISSING
 [OK] Impact TV Manele | OK | EPG MISSING
 [OK] Infinita TV | OK | EPG MISSING
@@ -1937,7 +1937,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Now 90s & 00s | OK | EPG MISSING
 [OK] NOW Rock | OK | EPG MISSING
 [OK] NOW Rock | OK | EPG MISSING
-[DOWN] NPC Radio e TV | DOWN | EPG MISSING
+[OK] NPC Radio e TV | OK | EPG MISSING
 [OK] Nueva Vida FM | OK | EPG MISSING
 [OK] Number 1 Ask | OK | EPG MISSING
 [OK] Number 1 Damar | OK | EPG MISSING
@@ -1968,9 +1968,9 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Power 101.7 FM | OK | EPG MISSING
 [OK] Power Dance | OK | EPG MISSING
 [OK] Power Hit Radio | OK | EPG MISSING
-[DOWN] Power Love | DOWN | EPG MISSING
+[OK] Power Love | OK | EPG MISSING
 [OK] PowerTurk Akustik | OK | EPG MISSING
-[OK] PowerTurk Slow | OK | EPG MISSING
+[DOWN] PowerTurk Slow | DOWN | EPG MISSING
 [OK] PowerTurk Taptaze | OK | EPG MISSING
 [DOWN] PRIDEtv LATAM | DOWN | EPG MISSING
 [OK] PTC Chakde | OK | EPG MISSING
@@ -2007,7 +2007,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Radio Fx Net | OK | EPG MISSING
 [OK] Radio Hit FM TV | OK | EPG MISSING
 [OK] Radio Ibiza | OK | EPG MISSING
-[DOWN] Radio Ideal | DOWN | EPG MISSING
+[OK] Radio Ideal | OK | EPG MISSING
 [OK] Radio Immagine Tv | OK | EPG MISSING
 [OK] Radio Italia Cina TV | OK | EPG MISSING
 [OK] Radio Italia Trend TV | OK | EPG MISSING
@@ -2016,7 +2016,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Radio Karolina TV | OK | EPG MISSING
 [OK] Radio Libertà | OK | EPG MISSING
 [OK] Radio Lola TV | OK | EPG MISSING
-[OK] Radio Mambo TV | OK | EPG MISSING
+[DOWN] Radio Mambo TV | DOWN | EPG MISSING
 [OK] Radio Master | OK | EPG MISSING
 [OK] Radio Monte Kronio Tv (R.M.K.) | OK | EPG MISSING
 [OK] Radio Montecarlo TV | OK | EPG MISSING
@@ -2083,7 +2083,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] SONGTV Russia | OK | EPG MISSING
 [OK] SOY Plancha TV | OK | EPG MISSING
 [OK] SpektraTV | OK | EPG MISSING
-[DOWN] Spirit TV | DOWN | EPG MISSING
+[OK] Spirit TV | OK | EPG MISSING
 [OK] Star 101 FM | OK | EPG MISSING
 [OK] Steelbird Music | OK | EPG MISSING
 [OK] Stingray Classic Rock | OK | EPG MISSING
@@ -2179,7 +2179,7 @@ Generated: 2026-11-29 06:09 UTC
 [DOWN] Video Tour Channel | DOWN | EPG MISSING
 [OK] Vintage Music | OK | EPG MISSING
 [OK] Vintage Radio Tv | OK | EPG MISSING
-[OK] Virgin Radio | OK | EPG MISSING
+[DOWN] Virgin Radio | DOWN | EPG MISSING
 [OK] Virgin Radio TV | OK | EPG MISSING
 [OK] Vision Television | OK | EPG MISSING
 [OK] Visual Radio | OK | EPG MISSING
@@ -2697,7 +2697,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [DOWN] cam.indikom.ru/2 | DOWN | EPG MISSING
 [OK] cam.indikom.ru/9 | OK | EPG MISSING
-[DOWN] cam.indikom.ru/26 | DOWN | EPG MISSING
+[OK] cam.indikom.ru/26 | OK | EPG MISSING
 [OK] cam.indikom.ru/59 | OK | EPG MISSING
 [OK] cam.indikom.ru/63 | OK | EPG MISSING
 [DOWN] CAMERA PTZ KHÁCH SẠN HẢI TRIỀU ĐÀ NẴNG | DOWN | EPG MISSING
@@ -2910,7 +2910,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] USA - Estes Park | OK | EPG MISSING
 [OK] USA - feeder | OK | EPG MISSING
 [DOWN] USA - Kure Beach | DOWN | EPG MISSING
-[OK] USA - Platypus | OK | EPG MISSING
+[DOWN] USA - Platypus | DOWN | EPG MISSING
 [DOWN] USA - Southport | DOWN | EPG MISSING
 [DOWN] USA - Southport | DOWN | EPG MISSING
 [DOWN] USA - Southport 2 | DOWN | EPG MISSING
@@ -2946,9 +2946,9 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Абакан 12 | OK | EPG MISSING
 [OK] Абакан 13 | OK | EPG MISSING
 [OK] Абакан 14 | OK | EPG MISSING
-[OK] Алматы - ГК Шымбулак 1 | OK | EPG MISSING
-[OK] Алматы - ГК Шымбулак 4 | OK | EPG MISSING
-[OK] Алматы - ГК Шымбулак 5 | OK | EPG MISSING
+[DOWN] Алматы - ГК Шымбулак 1 | DOWN | EPG MISSING
+[DOWN] Алматы - ГК Шымбулак 4 | DOWN | EPG MISSING
+[DOWN] Алматы - ГК Шымбулак 5 | DOWN | EPG MISSING
 [OK] Апатиты 1 | OK | EPG MISSING
 [OK] Апатиты 3 | OK | EPG MISSING
 [OK] Апатиты 4 | OK | EPG MISSING
@@ -3007,12 +3007,12 @@ Generated: 2026-11-29 06:09 UTC
 [DOWN] Иркутск 1 | DOWN | EPG MISSING
 [DOWN] Иркутск 2 | DOWN | EPG MISSING
 [OK] Испания 8 | OK | EPG MISSING
-[DOWN] Кингисепп 1 | DOWN | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
-[OK] Кингисепп 2 | OK | EPG MISSING
+[OK] Кингисепп 1 | OK | EPG MISSING
 [DOWN] Кингисепп 2 | DOWN | EPG MISSING
-[OK] Кингисепп 4 | OK | EPG MISSING
+[OK] Кингисепп 2 | OK | EPG MISSING
 [DOWN] Кингисепп 4 | DOWN | EPG MISSING
+[OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Киржач 1 | OK | EPG MISSING
 [OK] Киржач 2 | OK | EPG MISSING
 [OK] Киржач 3 | OK | EPG MISSING
@@ -3089,7 +3089,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Мытищи - ул.В.Волошиной | OK | EPG MISSING
 [OK] Мытищи - ул.Мира.Дворец Культуры | OK | EPG MISSING
 [OK] Мытищи - ул.Трудовая | OK | EPG MISSING
-[OK] Мытищи 1 | OK | EPG MISSING
+[DOWN] Мытищи 1 | DOWN | EPG MISSING
 [OK] Мытищи 2 | OK | EPG MISSING
 [OK] Мытищи 4 | OK | EPG MISSING
 [OK] Мытищи 8 | OK | EPG MISSING
@@ -3146,7 +3146,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] Польша - Гдыня | OK | EPG MISSING
 [OK] Польша - Гдыня 2 | OK | EPG MISSING
 [OK] Польша - Сопот | OK | EPG MISSING
-[OK] Пушкино | OK | EPG MISSING
+[DOWN] Пушкино | DOWN | EPG MISSING
 [OK] Пушкино 1 | OK | EPG MISSING
 [OK] Пушкино 3 | OK | EPG MISSING
 [OK] Пушкино 5 | OK | EPG MISSING
@@ -3215,7 +3215,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] США - Морской лев | OK | EPG MISSING
 [OK] США - Пингвины 2 | OK | EPG MISSING
 [OK] США - Рифы | OK | EPG MISSING
-[OK] США - Утконос | OK | EPG MISSING
+[DOWN] США - Утконос | DOWN | EPG MISSING
 [OK] Тверь - Компьютерия 1 | OK | EPG MISSING
 [OK] Тверь - Компьютерия 2 | OK | EPG MISSING
 [OK] Тверь - Компьютерия 3 | OK | EPG MISSING
@@ -3274,7 +3274,7 @@ Generated: 2026-11-29 06:09 UTC
 [OK] 北京-黄花城水长城02 | OK | EPG MISSING
 [OK] 北京-黄花城水长城03 | OK | EPG MISSING
 [OK] 大丰麋鹿 | OK | EPG MISSING
-[DOWN] 安徽-九华山 | DOWN | EPG MISSING
+[OK] 安徽-九华山 | OK | EPG MISSING
 [OK] 安徽-九华山花台 | OK | EPG MISSING
 [OK] 安徽-宏村南湖 | OK | EPG MISSING
 [OK] 安徽-西递牌坊 | OK | EPG MISSING
@@ -3329,7 +3329,7 @@ Generated: 2026-11-29 06:09 UTC
 
 Total tested: 3290
 Skipped: 33
-Working: 2989
-Broken: 301
+Working: 2981
+Broken: 309
 EPG OK: 0
 EPG Missing: 3290
