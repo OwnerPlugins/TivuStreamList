@@ -1,9 +1,9 @@
 Playlist Health Check Report
-Generated: 2026-11-30 06:50 UTC
+Generated: 2026-12-01 14:52 UTC
 
 --- Details ---
 
-[SKIP] ---LAST UPDATE 23-11-2026 H. 07.57--- | Placeholder
+[SKIP] ---LAST UPDATE 30-11-2026 H. 08.48--- | Placeholder
 [SKIP] === Canali RAI=== | Placeholder
 [OK] RAI 1 | OK | EPG MISSING
 [OK] RAI 1 | OK | EPG MISSING
@@ -111,7 +111,7 @@ Generated: 2026-11-30 06:50 UTC
 [SKIP] --- Canali PlusTv --- | Placeholder
 [DOWN] Plus TV Sport | DOWN | EPG MISSING
 [DOWN] Plus TV Motori | DOWN | EPG MISSING
-[OK] Plus Tv Cinema | OK | EPG MISSING
+[DOWN] Plus Tv Cinema | DOWN | EPG MISSING
 [OK] AGRODOLCE | OK | EPG MISSING
 [OK] STAVOLTA TOCCA A ME | OK | EPG MISSING
 [OK] TAXI | OK | EPG MISSING
@@ -379,7 +379,7 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Radio Piterpan TV | OK | EPG MISSING
 [OK] Radio Punto Zero TV | OK | EPG MISSING
 [OK] Radio Sorriso TV | OK | EPG MISSING
-[DOWN] Ran Friul | DOWN | EPG MISSING
+[OK] Ran Friul | OK | EPG MISSING
 [DOWN] Ran Germ | DOWN | EPG MISSING
 [DOWN] Ran Network | DOWN | EPG MISSING
 [DOWN] Ran News | DOWN | EPG MISSING
@@ -541,7 +541,7 @@ Generated: 2026-11-30 06:50 UTC
 [SKIP] === Piemonte=== | Placeholder
 [OK] Rai 3 TGR Piemonte | OK | EPG MISSING
 [OK] Giocabet TV | OK | EPG MISSING
-[DOWN] GRP VeraTV | DOWN | EPG MISSING
+[OK] GRP VeraTV | OK | EPG MISSING
 [OK] LOVE MUSIC | OK | EPG MISSING
 [OK] Motori TV | OK | EPG MISSING
 [OK] Onda Novara TV | OK | EPG MISSING
@@ -764,1453 +764,34 @@ Generated: 2026-11-30 06:50 UTC
 [DOWN] RSI La1 | DOWN | EPG MISSING
 [DOWN] RSI La2 | DOWN | EPG MISSING
 [OK] --- SPORT --- | OK | EPG MISSING
-[OK] 30A Golf Kingdom (720p) | OK | EPG MISSING
-[OK] :Šport (1080p) | OK | EPG MISSING
-[OK] ACC Digital Network | OK | EPG MISSING
-[OK] ADO TV | OK | EPG MISSING
-[OK] Africa 24 Sport | OK | EPG MISSING
-[OK] Alfa Sport (1080p) [Not 24/7] | OK | EPG MISSING
-[OK] Alkass Five (1080p) | OK | EPG MISSING
-[OK] Alkass Four (1080p) | OK | EPG MISSING
-[OK] Alkass One (1080p) | OK | EPG MISSING
-[OK] Alkass Seven (1080p) | OK | EPG MISSING
-[OK] Alkass SHOOF (1080p) | OK | EPG MISSING
-[OK] Alkass SHOOF 2 (1080p) | OK | EPG MISSING
-[OK] Alkass Six (1080p) | OK | EPG MISSING
-[OK] Alkass Three (1080p) | OK | EPG MISSING
-[OK] Alkass Two (1080p) | OK | EPG MISSING
-[OK] AntenaSport (1280p) [Not 24/7] | OK | EPG MISSING
-[OK] Arena Sport1 [HR] | OK | EPG MISSING
-[OK] Arena Sport10 [HR] | OK | EPG MISSING
-[OK] Arena Sport2 [HR] | OK | EPG MISSING
-[OK] Arena Sport3 [HR] | OK | EPG MISSING
-[OK] Arena Sport4 [HR] | OK | EPG MISSING
-[OK] Arena Sport5 [HR] | OK | EPG MISSING
-[OK] Arena Sport6 [HR] | OK | EPG MISSING
-[OK] Arena Sport7 [HR] | OK | EPG MISSING
-[OK] Arena Sport8 [HR] | OK | EPG MISSING
-[OK] Arena Sport9 [HR] | OK | EPG MISSING
-[OK] AS3 Sport TV (1080p) | OK | EPG MISSING
-[OK] Astrahan.Ru Sport | OK | EPG MISSING
-[OK] ATG Live | OK | EPG MISSING
-[OK] Bahrain Sports 1 | OK | EPG MISSING
-[OK] Bahrain Sports 2 | OK | EPG MISSING
 [OK] beIN SPORTS Xtra | OK | EPG MISSING
-[DOWN] beIN SPORTS Xtra (1080p) | DOWN | EPG MISSING
-[OK] beIN Sports XTRA en Espanol (1080p) | OK | EPG MISSING
 [OK] beIN SPORTS Xtra en Español | OK | EPG MISSING
-[OK] BEK TV Sports West | OK | EPG MISSING
-[OK] Belarus-5 | OK | EPG MISSING
-[OK] Bellator MMA | OK | EPG MISSING
-[OK] Billiard TV | OK | EPG MISSING
-[OK] Blue Sport 1 [CH] | OK | EPG MISSING
-[OK] Blue Sport 2 [CH] | OK | EPG MISSING
-[OK] Blue Sport 3 [CH] | OK | EPG MISSING
-[OK] Blue Sport 4 [CH] | OK | EPG MISSING
-[OK] Blue Sport 5 [CH] | OK | EPG MISSING
-[OK] Blue Sport 6 [CH] | OK | EPG MISSING
-[OK] Blue Sport 7 [CH] | OK | EPG MISSING
-[OK] Blue Sport 8 [CH] | OK | EPG MISSING
-[DOWN] Canal do Inter (720p) [Not 24/7] | DOWN | EPG MISSING
-[OK] CazeTV | OK | EPG MISSING
-[DOWN] CBC Sport HD [Geo-blocked] | DOWN | EPG MISSING
-[OK] CBS Sports Golazo Network | OK | EPG MISSING
-[OK] CBS Sports HQ | OK | EPG MISSING
-[OK] CCTV-16 (1080p) | OK | EPG MISSING
-[OK] CCTV-5 (720p) | OK | EPG MISSING
-[OK] CCTV-5+ (720p) | OK | EPG MISSING
-[DOWN] CDN Deportes (720p) | DOWN | EPG MISSING
 [OK] CHGO Sports | OK | EPG MISSING
-[OK] ColimdoT TV (720p) | OK | EPG MISSING
-[OK] Combate Global | OK | EPG MISSING
-[OK] Como TV 1 | OK | EPG MISSING
-[OK] Como TV 2 | OK | EPG MISSING
-[OK] Como TV 3 | OK | EPG MISSING
-[OK] Como TV 4 | OK | EPG MISSING
-[OK] Como TV 5 | OK | EPG MISSING
-[OK] Cricket Gold (1080p) | OK | EPG MISSING
-[OK] Dazn 1 [PT] | OK | EPG MISSING
-[OK] Dazn 2 [PT] | OK | EPG MISSING
-[OK] Dazn 3 [PT] | OK | EPG MISSING
-[OK] Dazn 4 [PT] | OK | EPG MISSING
-[OK] Dazn 5 [PT] | OK | EPG MISSING
-[DOWN] DAZN Combat (1080p) | DOWN | EPG MISSING
-[OK] DC TV [UK] | OK | EPG MISSING
-[OK] DD Sports | OK | EPG MISSING
-[OK] Deportes TVC (1080p) | OK | EPG MISSING
-[DOWN] DirecTV Sports (1080p) | DOWN | EPG MISSING
-[OK] DP World Tour | OK | EPG MISSING
-[OK] DraftKings Network | OK | EPG MISSING
-[OK] DraftKings Network (1080p) | OK | EPG MISSING
-[DOWN] DSports Uruguay | DOWN | EPG MISSING
-[OK] Eleven Sport 1 [PL] | OK | EPG MISSING
-[OK] Eleven Sport 2 [PL] | OK | EPG MISSING
-[OK] Eleven Sport 3 [PL] | OK | EPG MISSING
-[OK] Eleven Sport 4 [PL] | OK | EPG MISSING
-[OK] Equidia (1080p) | OK | EPG MISSING
-[OK] ERT Sports 1 (1080p) | OK | EPG MISSING
-[OK] ERT Sports 2 (1080p) | OK | EPG MISSING
-[DOWN] ESPN Deportes (360p) | DOWN | EPG MISSING
-[OK] ESPN8 The Ocho | OK | EPG MISSING
-[OK] Esport3 (1080p) [Not 24/7] | OK | EPG MISSING
 [OK] Esports Edge | OK | EPG MISSING
-[OK] Eurosport 1 (it) | OK | EPG MISSING
-[OK] Eurosport 2 (it) | OK | EPG MISSING
-[OK] Eurosport 3 (it) | OK | EPG MISSING
-[OK] Eurosport 4 (it) | OK | EPG MISSING
-[OK] Eurosport 5 (it) | OK | EPG MISSING
-[OK] Eurosport 6 (it) | OK | EPG MISSING
-[OK] F1 Channel (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] F1 Channel (720p) | OK | EPG MISSING
-[OK] FanDuel Racing | OK | EPG MISSING
-[OK] FanDuel TV | OK | EPG MISSING
-[OK] FB TV | OK | EPG MISSING
-[OK] FB TV | OK | EPG MISSING
-[OK] FIFA+ (720p) | OK | EPG MISSING
-[OK] FIFA+ French (720p) | OK | EPG MISSING
-[OK] FIFA+ German (720p) | OK | EPG MISSING
-[OK] FIFA+ Hispanic America (720p) | OK | EPG MISSING
-[OK] FIFA+ Italy (720p) | OK | EPG MISSING
-[OK] FIFA+ Portuguese (720p) | OK | EPG MISSING
-[OK] FIFA+ Spain (720p) | OK | EPG MISSING
-[OK] FIFA+ United States | OK | EPG MISSING
-[OK] FIFA+ Women (720p) | OK | EPG MISSING
-[DOWN] Fight Network | DOWN | EPG MISSING
-[DOWN] Fight Network (1080p) | DOWN | EPG MISSING
-[OK] FITE 24/7 | OK | EPG MISSING
-[OK] FloHockey | OK | EPG MISSING
-[OK] FloRacing | OK | EPG MISSING
-[OK] Fox Deportes | OK | EPG MISSING
-[DOWN] Fox Deportes (1280p) | DOWN | EPG MISSING
 [OK] FOX Sports | OK | EPG MISSING
-[DOWN] Fox Sports 1 (1280p) | DOWN | EPG MISSING
 [OK] FTF Sports | OK | EPG MISSING
-[OK] FTF Sports | OK | EPG MISSING
-[OK] FTV | OK | EPG MISSING
 [OK] Fubo Sports Network | OK | EPG MISSING
-[OK] Fubo Sports Network | OK | EPG MISSING
-[OK] fubo Sports Network (1080p) | OK | EPG MISSING
-[OK] FUEL TV | OK | EPG MISSING
-[OK] Fuel TV (1080p) | OK | EPG MISSING
-[OK] FUEL TV Europe | OK | EPG MISSING
-[OK] FUEL TV US | OK | EPG MISSING
-[DOWN] Futbol | DOWN | EPG MISSING
-[DOWN] Game Channel | DOWN | EPG MISSING
-[OK] Game+ (720p) | OK | EPG MISSING
-[OK] Gaora Sports (544p) | OK | EPG MISSING
-[OK] ge Fast | OK | EPG MISSING
-[OK] GEM Fit | OK | EPG MISSING
-[OK] GEM Sport | OK | EPG MISSING
-[OK] GLORY Kickboxing | OK | EPG MISSING
-[OK] GLORY Kickboxing (720p) | OK | EPG MISSING
-[OK] Goal Zone (1080p) | OK | EPG MISSING
-[DOWN] Gol Classics | DOWN | EPG MISSING
-[OK] Golf Channel Latin America | OK | EPG MISSING
-[OK] Golf Network (544p) | OK | EPG MISSING
-[OK] Hard Knocks | OK | EPG MISSING
 [OK] HBCU-GO Sports | OK | EPG MISSING
-[DOWN] Horizon Sports (720p) | DOWN | EPG MISSING
-[OK] Horse TV (720p) | OK | EPG MISSING
-[OK] HTSpor TV (1080p) | OK | EPG MISSING
-[OK] HTV Thể thao (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Inter TV | OK | EPG MISSING
-[OK] InTrouble | OK | EPG MISSING
-[OK] INTROUBLE (1080p) | OK | EPG MISSING
-[OK] IRIB3 | OK | EPG MISSING
-[OK] ITV Deportes | OK | EPG MISSING
-[OK] J Sports 1 (544p) | OK | EPG MISSING
-[OK] J Sports 2 (544p) | OK | EPG MISSING
-[OK] J Sports 3 (544p) | OK | EPG MISSING
-[OK] J Sports 4 (544p) | OK | EPG MISSING
-[DOWN] Jordan Sport | DOWN | EPG MISSING
-[OK] Jordan Sport (1080p) | OK | EPG MISSING
-[OK] Jordan Sport 2 (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Juventus Play | OK | EPG MISSING
-[OK] K19 | OK | EPG MISSING
-[OK] KCMN-LD 42.6 | OK | EPG MISSING
-[DOWN] KHL (720p) | DOWN | EPG MISSING
-[DOWN] KHL Prime (720p) | DOWN | EPG MISSING
-[DOWN] KOZOOM TV (1080p) | DOWN | EPG MISSING
-[OK] KTV Sport | OK | EPG MISSING
-[OK] KTV Sport Plus | OK | EPG MISSING
-[DOWN] L'Equipe (1080p) | DOWN | EPG MISSING
-[DOWN] L1 Max (720p) | DOWN | EPG MISSING
-[OK] Lacrosse TV | OK | EPG MISSING
-[DOWN] LaLiga Hypermotion (1080p) | DOWN | EPG MISSING
-[OK] LaLiga TV | OK | EPG MISSING
-[OK] LRT Plius (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Lucha Libre AAA | OK | EPG MISSING
-[DOWN] Lóverseny közvetítés (420p) | DOWN | EPG MISSING
-[DOWN] M-Net Sport (720p) | DOWN | EPG MISSING
-[OK] M4 Sport | OK | EPG MISSING
-[OK] MadeinBO TV | OK | EPG MISSING
-[DOWN] Match! Boets (576p) | DOWN | EPG MISSING
-[DOWN] Match! Strana (720p) | DOWN | EPG MISSING
-[DOWN] Meridiano TV (480p) | DOWN | EPG MISSING
-[OK] MLB | OK | EPG MISSING
-[OK] MLB Channel (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] MMA TV.com (1080p) | OK | EPG MISSING
-[DOWN] MMA-TV (576p) | DOWN | EPG MISSING
-[OK] MNB Sport | OK | EPG MISSING
-[OK] Monterrico TV (1080p) [Not 24/7] | OK | EPG MISSING
-[OK] More Than Sports TV | OK | EPG MISSING
-[DOWN] MSG Plus (720p) [Not 24/7] | DOWN | EPG MISSING
 [OK] MSG Sports Zone | OK | EPG MISSING
-[OK] Multivisión Sports (720p) [Not 24/7] | OK | EPG MISSING
-[OK] MUTV (720p) | OK | EPG MISSING
-[OK] Nautical Channel (720p) | OK | EPG MISSING
-[OK] NBA TV | OK | EPG MISSING
-[OK] NBA TV Canada (1080p) | OK | EPG MISSING
-[DOWN] NBC Sports Bay Area (720p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] NBC Sports Boston (1080p) [Not 24/7] | DOWN | EPG MISSING
 [OK] NBC Sports NOW | OK | EPG MISSING
-[OK] NBC Sports NOW | OK | EPG MISSING
-[OK] NBC Sports NOW (1080p) | OK | EPG MISSING
-[DOWN] NBC Sports Philadelphia (720p) [Not 24/7] | DOWN | EPG MISSING
-[OK] NFL Channel | OK | EPG MISSING
-[DOWN] NFL RedZone (720p) [Not 24/7] | DOWN | EPG MISSING
-[OK] NHRA TV | OK | EPG MISSING
-[OK] NHRA TV (1080p) | OK | EPG MISSING
-[OK] Nittele G Plus (544p) | OK | EPG MISSING
-[DOWN] Nudge Sports Channel (1080p) | DOWN | EPG MISSING
-[OK] Olympic Channel [Geo-blocked] | OK | EPG MISSING
-[OK] Oman Sports TV | OK | EPG MISSING
-[DOWN] One Golf (720p) | DOWN | EPG MISSING
-[DOWN] Ovacion TV | DOWN | EPG MISSING
-[OK] Ovacion TV (720p) [Not 24/7] | OK | EPG MISSING
-[OK] Overtime (1080p) | OK | EPG MISSING
-[OK] Pac 12 Insider (1080p) | OK | EPG MISSING
-[OK] Pac-12 Insider | OK | EPG MISSING
-[OK] PBR RidePass (720p) | OK | EPG MISSING
-[OK] Persiana Fight | OK | EPG MISSING
-[OK] PGA Tour | OK | EPG MISSING
-[OK] PGA Tour (1080p) | OK | EPG MISSING
 [OK] PHLY Sports | OK | EPG MISSING
-[OK] Pluto TV Futbol Para Fans (1080p) | OK | EPG MISSING
-[DOWN] Poker Go | DOWN | EPG MISSING
-[OK] Poker Go (1080p) | OK | EPG MISSING
-[OK] Premier Sports | OK | EPG MISSING
-[OK] Premier Sports 2 | OK | EPG MISSING
-[DOWN] Premiere FC 1 | DOWN | EPG MISSING
-[DOWN] Premiere FC 2 | DOWN | EPG MISSING
-[DOWN] Premiere FC 3 | DOWN | EPG MISSING
-[DOWN] Premiere FC 4 | DOWN | EPG MISSING
-[DOWN] Premiere FC 5 | DOWN | EPG MISSING
-[DOWN] Premiere FC 6 | DOWN | EPG MISSING
-[DOWN] Premiere FC 7 | DOWN | EPG MISSING
-[DOWN] Premiere FC 8 | DOWN | EPG MISSING
-[DOWN] PRO Sport International | DOWN | EPG MISSING
-[DOWN] PTV Sports (1080p) | DOWN | EPG MISSING
-[OK] QazSport | OK | EPG MISSING
-[OK] RACER International (1080p) | OK | EPG MISSING
-[OK] Racer Network | OK | EPG MISSING
-[OK] Racer Network (1080p) | OK | EPG MISSING
-[OK] Racer Select | OK | EPG MISSING
-[OK] Racing.com (720p) | OK | EPG MISSING
-[DOWN] Radio Turrialba TV Sports (720p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] Rai Sport | DOWN | EPG MISSING
-[OK] Rally TV | OK | EPG MISSING
-[OK] Real Madrid TV | OK | EPG MISSING
-[OK] Realitatea Sportiva (720p) | OK | EPG MISSING
-[OK] Realmadrid TV (720p) | OK | EPG MISSING
-[OK] Red Bull TV | OK | EPG MISSING
-[OK] Red Bull TV (1080p) | OK | EPG MISSING
-[OK] Red Bull TV AU | OK | EPG MISSING
-[OK] Red Bull TV BR | OK | EPG MISSING
-[OK] Red Bull TV DE (1080p) | OK | EPG MISSING
-[OK] Red Bull TV ES | OK | EPG MISSING
-[OK] Red Bull TV UK (1080p) | OK | EPG MISSING
-[OK] Red Bull TV US | OK | EPG MISSING
-[OK] Right Now TV | OK | EPG MISSING
-[DOWN] Right Now Tv (720p) | DOWN | EPG MISSING
-[OK] RTA Sport | OK | EPG MISSING
-[OK] RTA Sport (1080p) | OK | EPG MISSING
-[DOWN] RTI La 3 (1080p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] RTSH Sport (1080p) | DOWN | EPG MISSING
-[DOWN] Russian Extreme (576p) | DOWN | EPG MISSING
 [OK] Ryz Sports Network | OK | EPG MISSING
-[OK] S Sport | OK | EPG MISSING
-[OK] S Sport 2 | OK | EPG MISSING
-[OK] San Marino RTV Sport (720p) | OK | EPG MISSING
 [OK] Scripps Sports Network | OK | EPG MISSING
-[OK] Sharjah Sports (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sin Po TV (540p) | OK | EPG MISSING
-[DOWN] SKI TV (1080p) [Not 24/7] | DOWN | EPG MISSING
-[OK] Sky Racing 1 | OK | EPG MISSING
-[OK] Sky Racing 2 | OK | EPG MISSING
-[OK] Sky Thoroughbred Central (720p) [Geo-blocked] | OK | EPG MISSING
-[DOWN] SMG Football Channel | DOWN | EPG MISSING
-[OK] Sony Sports Ten 1 (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 1 HD (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 2 (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 2 HD (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 3 Hindi (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 3 Hindi HD (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 4 (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sony Sports Ten 4 Telugu (1080p) | OK | EPG MISSING
-[DOWN] Sony Sports Ten 5 HD (1080p) | DOWN | EPG MISSING
-[DOWN] SOS Kanal Plus | DOWN | EPG MISSING
 [OK] Speed Sport 1 | OK | EPG MISSING
-[DOWN] Sport 1 (1280p) | DOWN | EPG MISSING
-[OK] SPORT 1 [CZ] | OK | EPG MISSING
-[OK] SPORT 2 [CZ] | OK | EPG MISSING
-[OK] Sport Italia (1080p) | OK | EPG MISSING
-[OK] Sport TV 1 [PT] | OK | EPG MISSING
-[OK] Sport TV 2 [PT] | OK | EPG MISSING
-[OK] Sport TV 3 [PT] | OK | EPG MISSING
-[OK] Sport TV 4 [PT] | OK | EPG MISSING
-[OK] Sport TV 5 [PT] | OK | EPG MISSING
-[OK] Sport TV 6 [PT] | OK | EPG MISSING
-[OK] Sport TV 7 [PT] | OK | EPG MISSING
-[DOWN] Sportdigital FUSSBALL HD (1080p) | DOWN | EPG MISSING
-[OK] Sportitalia 24 (720p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sportitalia Motori (720p) [Geo-blocked] | OK | EPG MISSING
-[OK] Sportitalia Solocalcio (1080p) | OK | EPG MISSING
-[OK] SportKlub 1 [HR] | OK | EPG MISSING
-[OK] SportKlub 10 [HR] | OK | EPG MISSING
-[OK] SportKlub 11 [HR] | OK | EPG MISSING
-[OK] SportKlub 12 [HR] | OK | EPG MISSING
-[OK] SportKlub 2 [HR] | OK | EPG MISSING
-[OK] SportKlub 3 [HR] | OK | EPG MISSING
-[OK] SportKlub 4 [HR] | OK | EPG MISSING
-[OK] SportKlub 5 [HR] | OK | EPG MISSING
-[OK] SportKlub 6 [HR] | OK | EPG MISSING
-[OK] SportKlub 7 [HR] | OK | EPG MISSING
-[OK] SportKlub 8 [HR] | OK | EPG MISSING
-[OK] SportKlub 9 [HR] | OK | EPG MISSING
-[OK] Sports Connect (720p) | OK | EPG MISSING
-[DOWN] Sports TV (720p) [Geo-blocked] | DOWN | EPG MISSING
 [OK] SPORTSGRID | OK | EPG MISSING
-[OK] SportsGrid | OK | EPG MISSING
-[OK] SportsGrid | OK | EPG MISSING
-[DOWN] SportsGrid (1080p) | DOWN | EPG MISSING
-[DOWN] SportsTVPlus (1080p) | DOWN | EPG MISSING
-[DOWN] SporTV (1280p) | DOWN | EPG MISSING
-[DOWN] SporTV 2 (1280p) | DOWN | EPG MISSING
-[DOWN] SporTV 2 Alternativo (720p) | DOWN | EPG MISSING
-[DOWN] SporTV 3 (1080p) | DOWN | EPG MISSING
-[DOWN] SporTV Alternativo (720p) | DOWN | EPG MISSING
-[OK] SPOTV (720p) | OK | EPG MISSING
-[OK] SPOTV 2 (1080p) | OK | EPG MISSING
-[OK] SPOTV2 | OK | EPG MISSING
-[OK] Stadium | OK | EPG MISSING
-[OK] Stadium (720p) | OK | EPG MISSING
-[OK] Star Sports 1 HD (1080p) | OK | EPG MISSING
-[OK] Star Sports 1 Hindi (576p) | OK | EPG MISSING
-[DOWN] Star Sports 1 Hindi HD (1080p) | DOWN | EPG MISSING
-[DOWN] Star Sports 1 Tamil HD (1080p) | DOWN | EPG MISSING
-[DOWN] Star Sports 2 HD (1080p) | DOWN | EPG MISSING
-[OK] Star Sports 2 Hindi HD (1080p) | OK | EPG MISSING
-[DOWN] Star Sports 2 Tamil (576p) | DOWN | EPG MISSING
-[DOWN] Star Sports 3 (576p) | DOWN | EPG MISSING
-[OK] Strongman (720p) | OK | EPG MISSING
-[OK] Strongman Champions League (720p) | OK | EPG MISSING
-[OK] Supertennis | OK | EPG MISSING
-[OK] Swerve Combat (1080p) | OK | EPG MISSING
-[OK] Swerve Sports | OK | EPG MISSING
-[OK] T Sports (720p) | OK | EPG MISSING
-[DOWN] Tabii Spor 6 (720p) [Geo-blocked] | DOWN | EPG MISSING
-[OK] Talent TV (720p) | OK | EPG MISSING
-[OK] talkSPORT (1080p) | OK | EPG MISSING
-[DOWN] TDM Sports Ch. 93 (720p) | DOWN | EPG MISSING
-[DOWN] Tele Rebelde | DOWN | EPG MISSING
-[DOWN] Teledeporte (1080p) | DOWN | EPG MISSING
-[OK] Teletrak (720p) | OK | EPG MISSING
-[DOWN] Ten Sports Pakistan | DOWN | EPG MISSING
-[OK] Tennis Channel | OK | EPG MISSING
-[OK] Tennis Channel (1080p) | OK | EPG MISSING
-[OK] TennisChannel 2 (720p) | OK | EPG MISSING
-[DOWN] The Cycling Channel | DOWN | EPG MISSING
-[OK] Thmanyah 1 (1080p) | OK | EPG MISSING
-[OK] Thmanyah 2 (1080p) | OK | EPG MISSING
-[OK] Thmanyah 3 (1080p) | OK | EPG MISSING
-[OK] Tigo Sports (1080p) | OK | EPG MISSING
-[OK] Tigo Sports (720p) | OK | EPG MISSING
-[DOWN] Tigo Sports (720p) [Geo-blocked] | DOWN | EPG MISSING
-[DOWN] Tigo Sports TV El Salvador (720p) [Geo-blocked] | DOWN | EPG MISSING
-[OK] Tigo Sports+ | OK | EPG MISSING
-[OK] TJK TV | OK | EPG MISSING
-[OK] TJK TV 2 (1080p) [Not 24/7] | OK | EPG MISSING
-[OK] TNC Sports (1080p) | OK | EPG MISSING
-[OK] TNT Sports 1 [UK] | OK | EPG MISSING
-[OK] TNT Sports 2 [UK] | OK | EPG MISSING
-[OK] TNT Sports 3 [UK] | OK | EPG MISSING
-[OK] TNT Sports 4 [UK] | OK | EPG MISSING
-[OK] Tour Spot TV | OK | EPG MISSING
-[OK] TR Sport | OK | EPG MISSING
-[OK] Trace Sport Stars | OK | EPG MISSING
-[OK] Trace Sport Stars (Australia) (1080p) | OK | EPG MISSING
-[OK] TRT Spor (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] TRT Spor Yildiz (1080p) [Geo-blocked] | OK | EPG MISSING
-[OK] TSN 1 [CA] | OK | EPG MISSING
-[OK] TSN 2 [CA] | OK | EPG MISSING
-[OK] TSN 3 [CA] | OK | EPG MISSING
-[OK] TSN 4 [CA] | OK | EPG MISSING
-[OK] TSN 5 [CA] | OK | EPG MISSING
-[OK] TSN The Ocho | OK | EPG MISSING
-[DOWN] TSN1 (1080p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] TSN2 (1080p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] TSN3 (1080p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] TSN4 (720p) [Not 24/7] | DOWN | EPG MISSING
-[DOWN] TSN5 (1080p) [Not 24/7] | DOWN | EPG MISSING
-[OK] Turbo | OK | EPG MISSING
-[DOWN] Turf Movil | DOWN | EPG MISSING
-[DOWN] TVMatic Fight (720p) | DOWN | EPG MISSING
-[OK] TVMsport+ (1080p) | OK | EPG MISSING
-[DOWN] TVP Sport (1080p) | DOWN | EPG MISSING
-[OK] TVR Sport | OK | EPG MISSING
-[OK] TVRI Sport | OK | EPG MISSING
-[OK] TVS Bowling Network | OK | EPG MISSING
-[OK] TVS Boxing | OK | EPG MISSING
-[OK] TVS Classic Sports | OK | EPG MISSING
-[OK] TVS Sports | OK | EPG MISSING
-[OK] TVS Sports Bureau | OK | EPG MISSING
-[OK] TVS Turbo | OK | EPG MISSING
-[OK] TVS Women Sports | OK | EPG MISSING
-[OK] TyC Sports | OK | EPG MISSING
-[OK] TyC Sports USA | OK | EPG MISSING
-[OK] Türkmenistan Sport (406p) [Not 24/7] | OK | EPG MISSING
-[OK] Unbeaten | OK | EPG MISSING
-[OK] Varzesh TV | OK | EPG MISSING
-[OK] Viaplay TV (Finland) (720p) [Not 24/7] | OK | EPG MISSING
-[DOWN] viju+ Sport (576p) | DOWN | EPG MISSING
-[OK] VITAL Drive | OK | EPG MISSING
-[OK] W14DK-D 14.5 | OK | EPG MISSING
-[OK] Willow Sports | OK | EPG MISSING
-[OK] Willow Sports (1080p) | OK | EPG MISSING
-[DOWN] Win Sports (1080p) | DOWN | EPG MISSING
-[DOWN] Win+ Futbol | DOWN | EPG MISSING
 [OK] Women's Sports Network | OK | EPG MISSING
-[OK] World of Freesports | OK | EPG MISSING
-[OK] World of Freesports | OK | EPG MISSING
-[OK] World Poker Tour | OK | EPG MISSING
-[OK] World Poker Tour (1080p) | OK | EPG MISSING
-[OK] World Poker Tour UK | OK | EPG MISSING
 [OK] Yahoo! Sports Network | OK | EPG MISSING
-[OK] Ziggo Sport 1 [NL] | OK | EPG MISSING
-[OK] Ziggo Sport 2 [NL] | OK | EPG MISSING
-[OK] Ziggo Sport 3 [NL] | OK | EPG MISSING
-[OK] Ziggo Sport 4 [NL] | OK | EPG MISSING
-[OK] Ziggo Sport 5 [NL] | OK | EPG MISSING
-[OK] Ziggo Sport 6 [NL] | OK | EPG MISSING
-[DOWN] Zoy TV Sports 1 (1080p) [Not 24/7] | DOWN | EPG MISSING
-[OK] ČT Sport (720p) | OK | EPG MISSING
-[OK] Đồng Nai 2 (480p) [Not 24/7] | OK | EPG MISSING
-[OK] Беларусь 5 Интернет (1080p) [Not 24/7] | OK | EPG MISSING
-[DOWN] Бокс ТВ (720p) | DOWN | EPG MISSING
-[DOWN] МАТЧ! Арена (720p) | DOWN | EPG MISSING
-[DOWN] МАТЧ! Игра (720p) | DOWN | EPG MISSING
-[OK] Матч! Планета (720p) | OK | EPG MISSING
-[OK] СТАРТ Триумф | OK | EPG MISSING
-[OK] УТРК Спорт (480p) [Not 24/7] | OK | EPG MISSING
-[DOWN] Футбол (720p) | DOWN | EPG MISSING
-[OK] 山东体育 (1080p) [Geo-blocked] | OK | EPG MISSING
-[DOWN] 江苏体育 (576p) | DOWN | EPG MISSING
 [SKIP] --- NEWS ITALIA --- | Placeholder
-[OK] ---LAST UPDATE 23-11-2026 H. 04.55--- | OK | EPG MISSING
-[OK] Camera dei Deputati | OK | EPG MISSING
-[OK] Class CNBC | OK | EPG MISSING
-[OK] Class CNBC | OK | EPG MISSING
-[OK] Cusano News 7 | OK | EPG MISSING
-[OK] Etna Espresso Channel | OK | EPG MISSING
-[OK] eTv Marche | OK | EPG MISSING
-[OK] eTv Rete 7 | OK | EPG MISSING
-[OK] Euronews | OK | EPG MISSING
-[OK] Euronews IN DIRETTA | OK | EPG MISSING
-[OK] Euronews Italian | OK | EPG MISSING
-[OK] Euronews Italiano | OK | EPG MISSING
-[OK] Giornale Radio News Tv | OK | EPG MISSING
-[OK] Giornale Radio TV | OK | EPG MISSING
-[OK] Giornale Radio Tv | OK | EPG MISSING
-[OK] L'altro Corriere TV | OK | EPG MISSING
-[DOWN] L'Altro Corriere Tv | DOWN | EPG MISSING
-[OK] LaC News 24 | OK | EPG MISSING
-[OK] Lira TV | OK | EPG MISSING
-[OK] Mathrubhumi News | OK | EPG MISSING
-[OK] Minformo TV | OK | EPG MISSING
-[OK] Radio Capital TiVu | OK | EPG MISSING
-[OK] Real News Kerala | OK | EPG MISSING
-[OK] Sky TG24 | OK | EPG MISSING
-[OK] Sky TG24 | OK | EPG MISSING
-[OK] TG Norba 24 | OK | EPG MISSING
-[OK] TGCOM 24 | OK | EPG MISSING
-[OK] TGCOM 24 | OK | EPG MISSING
-[OK] TGS Giornale di Sicilia | OK | EPG MISSING
-[OK] TRM h24 | OK | EPG MISSING
-[OK] TV9 Bharatvarsh | OK | EPG MISSING
-[OK] V6 News | OK | EPG MISSING
+[OK] ---LAST UPDATE 30-11-2026 H. 05.22--- | OK | EPG MISSING
 [SKIP] --- NEWS INTERNATIONAL --- | Placeholder
-[OK] ---LAST UPDATE 23-11-2026 H. 04.55--- | OK | EPG MISSING
-[OK] 10 TV | OK | EPG MISSING
-[OK] 13 Siam Thai | OK | EPG MISSING
-[OK] 22Scope News | OK | EPG MISSING
-[OK] 24 Horas | OK | EPG MISSING
-[OK] 24 Horas Canarias | OK | EPG MISSING
-[OK] 24 Horas Catalunya | OK | EPG MISSING
-[OK] 24 News | OK | EPG MISSING
-[OK] 24/7 Canal de Noticias | OK | EPG MISSING
-[OK] 360° News | OK | EPG MISSING
-[OK] 3CatInfo | OK | EPG MISSING
-[OK] 4TV News | OK | EPG MISSING
-[OK] 6 TV Telugu | OK | EPG MISSING
-[OK] 99TV | OK | EPG MISSING
-[OK] Aaj Tak | OK | EPG MISSING
-[OK] Abante TV | OK | EPG MISSING
-[OK] ABC News Live | OK | EPG MISSING
-[OK] ABC News Live 1 | OK | EPG MISSING
-[OK] ABC News Live 10 | OK | EPG MISSING
-[OK] ABC News Live 2 | OK | EPG MISSING
-[OK] ABC News Live 3 | OK | EPG MISSING
-[OK] ABC News Live 4 | OK | EPG MISSING
-[OK] ABC News Live 5 | OK | EPG MISSING
-[OK] ABC News Live 6 | OK | EPG MISSING
-[OK] ABC News Live 7 | OK | EPG MISSING
-[OK] ABC News Live 8 | OK | EPG MISSING
-[OK] ABC News Live 9 | OK | EPG MISSING
-[OK] ABC News Sydney | OK | EPG MISSING
-[OK] ABN Andhra Jyoti | OK | EPG MISSING
-[OK] ABN News | OK | EPG MISSING
-[OK] ABP Ananda | OK | EPG MISSING
-[OK] ABP Asmita | OK | EPG MISSING
-[OK] ABP Ganga | OK | EPG MISSING
-[OK] ABP Majha | OK | EPG MISSING
-[OK] ABP News | OK | EPG MISSING
-[OK] Actualidad 360 | OK | EPG MISSING
-[OK] ADN 40 | OK | EPG MISSING
-[OK] Advocate Broadcasting Network | OK | EPG MISSING
-[OK] Afghanistan International | OK | EPG MISSING
-[OK] Africa 24 | OK | EPG MISSING
-[OK] Africa 24 English | OK | EPG MISSING
-[OK] Africa 24 Sport | OK | EPG MISSING
-[OK] Africanews | OK | EPG MISSING
-[OK] Africanews French | OK | EPG MISSING
-[OK] Afrique54 TV | OK | EPG MISSING
-[OK] AKD Calcutta News | OK | EPG MISSING
-[OK] Al Arabiya English | OK | EPG MISSING
-[OK] Al Arabiya Programs | OK | EPG MISSING
-[OK] Al Araby TV | OK | EPG MISSING
-[OK] Al Araby TV 2 | OK | EPG MISSING
-[OK] Al Ekhbariya | OK | EPG MISSING
-[OK] Al Hadath | OK | EPG MISSING
-[OK] Al Jazeera 2 | OK | EPG MISSING
-[OK] Al Jazeera Arabic | OK | EPG MISSING
-[OK] Al Jazeera English | OK | EPG MISSING
-[OK] Al Jazeera Mubasher | OK | EPG MISSING
-[OK] Al Jazeera Mubasher 24 | OK | EPG MISSING
-[OK] Al Jazeera Mubasher Broadcast 2 | OK | EPG MISSING
-[OK] Al Masar TV | OK | EPG MISSING
-[OK] Al Masirah | OK | EPG MISSING
-[OK] Al Masirah Mubacher | OK | EPG MISSING
-[OK] Al Mayadeen TV | OK | EPG MISSING
-[OK] Al Najah News | OK | EPG MISSING
-[DOWN] Al Sharqiya News | DOWN | EPG MISSING
-[OK] Al Yaum TV | OK | EPG MISSING
-[OK] Al-Manar | OK | EPG MISSING
-[OK] AL24 News | OK | EPG MISSING
-[OK] Alarabiya | OK | EPG MISSING
-[OK] Aleph News | OK | EPG MISSING
-[OK] Alert TV | OK | EPG MISSING
-[OK] Almahriah TV | OK | EPG MISSING
-[OK] Altaghier TV | OK | EPG MISSING
-[OK] AmarUjala | OK | EPG MISSING
-[OK] America's Voice | OK | EPG MISSING
-[OK] AMX Noticias | OK | EPG MISSING
-[OK] Ananda Barta | OK | EPG MISSING
-[OK] Arirang TV | OK | EPG MISSING
-[OK] Arirang UN | OK | EPG MISSING
-[OK] AS TV | OK | EPG MISSING
-[OK] Asharq News | OK | EPG MISSING
-[OK] Asharq Radio | OK | EPG MISSING
-[OK] Asianet News | OK | EPG MISSING
-[OK] Asianet Suvarna News | OK | EPG MISSING
-[OK] Astra TV | OK | EPG MISSING
-[OK] Astrahan 24 | OK | EPG MISSING
-[OK] Atacama Noticias | OK | EPG MISSING
-[OK] Awaaz India TV | OK | EPG MISSING
-[OK] Bansal News | OK | EPG MISSING
-[OK] Baraka Television | OK | EPG MISSING
-[OK] BBC Arabic | OK | EPG MISSING
-[OK] BBC News Europe | OK | EPG MISSING
-[OK] BBC News HD | OK | EPG MISSING
-[OK] BBC Persian | OK | EPG MISSING
-[OK] BEK News | OK | EPG MISSING
-[OK] Belarus-24 | OK | EPG MISSING
-[OK] BFM Lyon | OK | EPG MISSING
-[OK] BFM2 | OK | EPG MISSING
-[OK] Bharat Express | OK | EPG MISSING
-[OK] Bharat Samachar | OK | EPG MISSING
-[OK] BIG TV | OK | EPG MISSING
-[OK] Big TV 24x7 | OK | EPG MISSING
-[OK] Black News Channel | OK | EPG MISSING
-[OK] Brian TV | OK | EPG MISSING
-[OK] BRK News | OK | EPG MISSING
-[OK] BT TV | OK | EPG MISSING
-[OK] BTB Info | OK | EPG MISSING
-[OK] BX Inform | OK | EPG MISSING
-[DOWN] Canal 1 Mar Menor Torre Pacheco | DOWN | EPG MISSING
-[OK] Canal 26 | OK | EPG MISSING
-[OK] Canal 33 Tijuana | OK | EPG MISSING
-[OK] Canal 38 | OK | EPG MISSING
-[OK] Canal E | OK | EPG MISSING
-[DOWN] Canal PyC | DOWN | EPG MISSING
-[OK] Canal Sur Noticias | OK | EPG MISSING
-[OK] Carivision | OK | EPG MISSING
-[OK] CBC News Network | OK | EPG MISSING
-[OK] CBS News 24/7 | OK | EPG MISSING
-[OK] CBS News Baltimore | OK | EPG MISSING
-[OK] CBS News Boston | OK | EPG MISSING
-[OK] CBS News Miami | OK | EPG MISSING
-[OK] CBS News Sacramento | OK | EPG MISSING
-[OK] CCTV+ 1 | OK | EPG MISSING
-[OK] CCTV+ 2 | OK | EPG MISSING
-[OK] CGTN | OK | EPG MISSING
-[DOWN] CGTN Arabic | DOWN | EPG MISSING
-[OK] CGTN French | OK | EPG MISSING
-[OK] CGTN Russian | OK | EPG MISSING
-[OK] CGTN Spanish | OK | EPG MISSING
-[DOWN] Channel One | DOWN | EPG MISSING
-[DOWN] Channel Y | DOWN | EPG MISSING
-[OK] Chardikla Gurbaani TV | OK | EPG MISSING
-[OK] Cheddar News | OK | EPG MISSING
-[OK] Chifeng Comprehensive News Chanel | OK | EPG MISSING
-[OK] Citrico TV | OK | EPG MISSING
-[OK] CityNews Calgary | OK | EPG MISSING
-[OK] CityNews Edmonton | OK | EPG MISSING
-[OK] CityNews Toronto | OK | EPG MISSING
-[OK] CityNews Vancouver | OK | EPG MISSING
-[OK] CNA | OK | EPG MISSING
-[OK] CNA | OK | EPG MISSING
-[OK] CNBC UK | OK | EPG MISSING
-[OK] Cnews Bharat | OK | EPG MISSING
-[OK] Conecta2TV | OK | EPG MISSING
-[OK] Contivision | OK | EPG MISSING
-[OK] Crimea 24 | OK | EPG MISSING
-[OK] CT24 | OK | EPG MISSING
-[OK] CTVN AKD Plus | OK | EPG MISSING
-[OK] Current Time TV | OK | EPG MISSING
-[OK] CVR English | OK | EPG MISSING
-[OK] Dabanga TV | OK | EPG MISSING
-[OK] DD Mizoram | OK | EPG MISSING
-[OK] DD News | OK | EPG MISSING
-[OK] De Ultimo Minuto TV | OK | EPG MISSING
-[OK] Desh TV | OK | EPG MISSING
-[OK] Di TV | OK | EPG MISSING
-[OK] Dijlah TV | OK | EPG MISSING
-[OK] Dim TV | OK | EPG MISSING
-[OK] Dotto TV | OK | EPG MISSING
-[OK] Dunya News | OK | EPG MISSING
-[OK] Dunya News UK | OK | EPG MISSING
-[OK] DVB TV | OK | EPG MISSING
-[OK] DW Arabic | OK | EPG MISSING
-[OK] DW English | OK | EPG MISSING
-[OK] DW Espanol | OK | EPG MISSING
-[OK] DW Russian | OK | EPG MISSING
-[OK] Ecotel TV | OK | EPG MISSING
-[OK] Egnatia TV | OK | EPG MISSING
-[OK] Entertainment Tonight | OK | EPG MISSING
-[OK] ERT News | OK | EPG MISSING
-[OK] Espace TV | OK | EPG MISSING
-[OK] Espreso TV | OK | EPG MISSING
-[OK] Estrella News | OK | EPG MISSING
-[OK] Euronews Albania | OK | EPG MISSING
-[OK] Exitosa TV | OK | EPG MISSING
-[OK] Expressen TV | OK | EPG MISSING
-[OK] First Channel News | OK | EPG MISSING
-[OK] First India News | OK | EPG MISSING
-[OK] Formula | OK | EPG MISSING
-[OK] Fox News Channel | OK | EPG MISSING
-[OK] Fox News Radio | OK | EPG MISSING
-[OK] France 24 Arabic | OK | EPG MISSING
-[OK] France 24 English | OK | EPG MISSING
-[OK] France 24 Español | OK | EPG MISSING
-[OK] France 24 French | OK | EPG MISSING
-[OK] Free Speech TV | OK | EPG MISSING
-[OK] FREEDOM | OK | EPG MISSING
-[OK] GB News | OK | EPG MISSING
-[OK] Geo Tez | OK | EPG MISSING
-[OK] Geopolis TV | OK | EPG MISSING
-[OK] Global Punjab | OK | EPG MISSING
-[OK] Good News Today | OK | EPG MISSING
-[OK] GS TV | OK | EPG MISSING
-[OK] GTC News | OK | EPG MISSING
-[OK] Guarantee News | OK | EPG MISSING
-[DOWN] Guardian Talk Radio | DOWN | EPG MISSING
-[OK] Haber Global | OK | EPG MISSING
-[OK] Haberturk TV | OK | EPG MISSING
-[DOWN] Haiti News Channel | DOWN | EPG MISSING
-[OK] Halab Today TV | OK | EPG MISSING
-[OK] Halk TV | OK | EPG MISSING
-[OK] Hamdard TV | OK | EPG MISSING
-[OK] Harbin Comprehensive News Channel | OK | EPG MISSING
-[DOWN] HCH | DOWN | EPG MISSING
-[OK] Hermanas Mirabal TV | OK | EPG MISSING
-[OK] High News | OK | EPG MISSING
-[OK] Hindi Khabar | OK | EPG MISSING
-[OK] Hir TV | OK | EPG MISSING
-[OK] HMTV | OK | EPG MISSING
-[OK] HNN 24x7 | OK | EPG MISSING
-[OK] HollyWire | OK | EPG MISSING
-[OK] Hornbill TV | OK | EPG MISSING
-[OK] I News | OK | EPG MISSING
-[OK] i24NEWS English USA | OK | EPG MISSING
-[OK] IBC 24 | OK | EPG MISSING
-[OK] Ici RDI | OK | EPG MISSING
-[OK] India Daily Live | OK | EPG MISSING
-[OK] India Today | OK | EPG MISSING
-[OK] India TV | OK | EPG MISSING
-[OK] India TV Aap Ki Adalat | OK | EPG MISSING
-[OK] India TV Speed News | OK | EPG MISSING
-[OK] Indywood TV | OK | EPG MISSING
-[OK] INews | OK | EPG MISSING
-[OK] Informatia TV | OK | EPG MISSING
-[OK] INH 24x7 | OK | EPG MISSING
-[OK] Iran International | OK | EPG MISSING
-[DOWN] Iran Press | DOWN | EPG MISSING
-[OK] IraneFarda TV | OK | EPG MISSING
-[OK] Izvestia | OK | EPG MISSING
-[OK] Janam TV | OK | EPG MISSING
-[OK] Kairali News | OK | EPG MISSING
-[DOWN] Kalaignar Seithigal | DOWN | EPG MISSING
-[OK] Kalinga TV | OK | EPG MISSING
-[OK] Kannur Vision | OK | EPG MISSING
-[OK] Kashish News | OK | EPG MISSING
-[OK] KBPX-LD 46.5 | OK | EPG MISSING
-[OK] Khabrain Abhi Tak | OK | EPG MISSING
-[OK] Kolkata TV | OK | EPG MISSING
-[OK] Krik-TV | OK | EPG MISSING
-[OK] KTN News | OK | EPG MISSING
-[OK] KTV 2 | OK | EPG MISSING
-[OK] KTV News | OK | EPG MISSING
-[OK] Kurdsat News | OK | EPG MISSING
-[OK] Lahore News | OK | EPG MISSING
-[DOWN] Legendarnyy 24 | DOWN | EPG MISSING
-[OK] Lenca TV | OK | EPG MISSING
-[OK] Libya Al Ahrar TV | OK | EPG MISSING
-[OK] Life TV | OK | EPG MISSING
-[OK] Lingkar TV | OK | EPG MISSING
-[OK] Linieros TV | OK | EPG MISSING
-[OK] LiveNOW from FOX | OK | EPG MISSING
-[OK] Living India News | OK | EPG MISSING
-[OK] LN24SA | OK | EPG MISSING
-[OK] Love Television | OK | EPG MISSING
-[OK] LRT Radijas | OK | EPG MISSING
-[OK] M95 Television Marbella | OK | EPG MISSING
-[OK] Madhimugam TV | OK | EPG MISSING
-[OK] Mahaa News | OK | EPG MISSING
-[OK] Malai Murasu TV | OK | EPG MISSING
-[OK] Manorama News | OK | EPG MISSING
-[OK] Mathrubhumi News | OK | EPG MISSING
-[OK] Medi1TV Afrique | OK | EPG MISSING
-[OK] Medi1TV Arabic | OK | EPG MISSING
-[OK] Medi1TV Maghreb | OK | EPG MISSING
-[OK] Media One | OK | EPG MISSING
-[OK] MediBizTV | OK | EPG MISSING
-[OK] Mega TV | OK | EPG MISSING
-[OK] Mekameleen TV | OK | EPG MISSING
-[OK] Metro TV | OK | EPG MISSING
-[OK] Mh 1 News | OK | EPG MISSING
-[OK] Mihan TV | OK | EPG MISSING
-[DOWN] Millet | DOWN | EPG MISSING
-[DOWN] Mir 24 | DOWN | EPG MISSING
-[OK] Mirror Now | OK | EPG MISSING
-[OK] Monaco Info | OK | EPG MISSING
-[OK] Moon TV | OK | EPG MISSING
-[OK] Naftemporiki TV | OK | EPG MISSING
-[OK] Nagaland TV | OK | EPG MISSING
-[OK] Nanduti | OK | EPG MISSING
-[OK] National Iranian Congress TV | OK | EPG MISSING
-[DOWN] NBC 2 | DOWN | EPG MISSING
-[OK] NBC News NOW | OK | EPG MISSING
-[OK] NCTV | OK | EPG MISSING
-[OK] NDTV 24x7 | OK | EPG MISSING
-[OK] NDTV India | OK | EPG MISSING
-[OK] NDTV Madhya Pradesh Chhattisgarh | OK | EPG MISSING
-[OK] NDTV Marathi | OK | EPG MISSING
-[OK] Neo News | OK | EPG MISSING
-[OK] News 1 India | OK | EPG MISSING
-[OK] News 1st | OK | EPG MISSING
-[OK] News 24 | OK | EPG MISSING
-[OK] News 24 | OK | EPG MISSING
-[OK] News 7 Tamil | OK | EPG MISSING
-[DOWN] News Central | DOWN | EPG MISSING
-[OK] News Daily 24 | OK | EPG MISSING
-[OK] News India 24x7 | OK | EPG MISSING
-[OK] News J | OK | EPG MISSING
-[OK] News Live | OK | EPG MISSING
-[OK] News Malayalam 24x7 | OK | EPG MISSING
-[OK] News Nation | OK | EPG MISSING
-[OK] News One | OK | EPG MISSING
-[OK] News Tamil 24x7 | OK | EPG MISSING
-[DOWN] News1 | DOWN | EPG MISSING
-[DOWN] News12 Bronx | DOWN | EPG MISSING
-[OK] News12 Hudson Valley | OK | EPG MISSING
-[OK] News12 Long Island | OK | EPG MISSING
-[OK] News12 New York | OK | EPG MISSING
-[OK] News18 Assam North-East | OK | EPG MISSING
-[OK] News18 Bangla | OK | EPG MISSING
-[OK] News18 Bihar Jharkhand | OK | EPG MISSING
-[OK] News18 Delhi NCR JK | OK | EPG MISSING
-[OK] News18 Gujarati | OK | EPG MISSING
-[OK] News18 India | OK | EPG MISSING
-[OK] News18 Kannada | OK | EPG MISSING
-[OK] News18 Kerala | OK | EPG MISSING
-[OK] News18 Madhya Pradesh/Chhattisgarh | OK | EPG MISSING
-[OK] News18 Marathi | OK | EPG MISSING
-[OK] News18 Odia | OK | EPG MISSING
-[OK] News18 Punjab/Haryana/Himachal | OK | EPG MISSING
-[OK] News18 Rajasthan | OK | EPG MISSING
-[OK] News18 Tamil Nadu | OK | EPG MISSING
-[OK] News18 Urdu | OK | EPG MISSING
-[OK] News18 Uttar Pradesh Uttarakhand | OK | EPG MISSING
-[OK] News9Live | OK | EPG MISSING
-[OK] Newsmax 2 | OK | EPG MISSING
-[OK] Newsmax TV | OK | EPG MISSING
-[OK] NewsTime Bangla | OK | EPG MISSING
-[OK] NewsWorld FAST | OK | EPG MISSING
-[OK] Newsy | OK | EPG MISSING
-[OK] NHK World-Japan | OK | EPG MISSING
-[DOWN] Nopola News | DOWN | EPG MISSING
-[OK] Norte Informativo TV | OK | EPG MISSING
-[OK] Northeast Live | OK | EPG MISSING
-[OK] Noticias 16 | OK | EPG MISSING
-[OK] Noticiero 90 Minutos | OK | EPG MISSING
-[OK] NowMedia Television | OK | EPG MISSING
-[OK] NTD TV English UK | OK | EPG MISSING
-[OK] NTD TV English USA | OK | EPG MISSING
-[OK] NTV Telugu | OK | EPG MISSING
-[OK] NW Info | OK | EPG MISSING
-[OK] O'zbekiston 24 | OK | EPG MISSING
-[OK] OAN Encore | OK | EPG MISSING
-[OK] OAN Plus | OK | EPG MISSING
-[DOWN] Observator News | DOWN | EPG MISSING
-[OK] OlayTurk TV | OK | EPG MISSING
-[OK] Oman TV Mubashir | OK | EPG MISSING
-[OK] Onda 15 TV | OK | EPG MISSING
-[OK] Onda Valencia TV | OK | EPG MISSING
-[OK] One America News Network | OK | EPG MISSING
-[OK] Ora News | OK | EPG MISSING
-[OK] Palestine Al Yawm | OK | EPG MISSING
-[OK] Palestine Today | OK | EPG MISSING
-[OK] Palitra News | OK | EPG MISSING
-[OK] Payam TV | OK | EPG MISSING
-[OK] Payvand TV | OK | EPG MISSING
-[OK] Perviy Informationniy | OK | EPG MISSING
-[OK] Pervyy Respublikanskiy | OK | EPG MISSING
-[OK] Plena TV | OK | EPG MISSING
-[DOWN] Polimer News | DOWN | EPG MISSING
-[OK] Power TV | OK | EPG MISSING
-[OK] Pratham Khabar 24x7 | OK | EPG MISSING
-[OK] Pratidin Time | OK | EPG MISSING
-[OK] Prensa Latina TV | OK | EPG MISSING
-[DOWN] Press TV | DOWN | EPG MISSING
-[OK] Prime9 News | OK | EPG MISSING
-[DOWN] PRO TV Chisinau | DOWN | EPG MISSING
-[OK] PROTV News | OK | EPG MISSING
-[OK] Prudent Media | OK | EPG MISSING
-[OK] PSN | OK | EPG MISSING
-[OK] PSN Canal 45.2 | OK | EPG MISSING
-[OK] PTC News | OK | EPG MISSING
-[OK] PTV | OK | EPG MISSING
-[OK] Public TV | OK | EPG MISSING
-[OK] Puranoticia TV | OK | EPG MISSING
-[OK] Puthiya Thalaimurai | OK | EPG MISSING
-[OK] Radio Ancon | OK | EPG MISSING
-[DOWN] Radio Isla TV | DOWN | EPG MISSING
-[DOWN] RCR | DOWN | EPG MISSING
-[OK] RCV TV | OK | EPG MISSING
-[OK] RDN | OK | EPG MISSING
-[OK] Real News Kerala | OK | EPG MISSING
-[DOWN] Realitatea TV | DOWN | EPG MISSING
-[OK] Record News | OK | EPG MISSING
-[OK] Red TV Lebanon | OK | EPG MISSING
-[OK] Red+ | OK | EPG MISSING
-[OK] Redseat The First | OK | EPG MISSING
-[OK] Republic Bangla | OK | EPG MISSING
-[OK] Republic Bharat | OK | EPG MISSING
-[OK] Republic Kannada | OK | EPG MISSING
-[OK] Republic TV | OK | EPG MISSING
-[OK] Reuters TV | OK | EPG MISSING
-[OK] RNN | OK | EPG MISSING
-[OK] Rozana Spokesman | OK | EPG MISSING
-[DOWN] RPP TV | DOWN | EPG MISSING
-[OK] RSelvaTV | OK | EPG MISSING
-[DOWN] RT | DOWN | EPG MISSING
-[DOWN] RT Arabic | DOWN | EPG MISSING
-[DOWN] RT DE | DOWN | EPG MISSING
-[OK] RT en Espanol | OK | EPG MISSING
-[OK] RT France | OK | EPG MISSING
-[DOWN] RT India | DOWN | EPG MISSING
-[OK] RTU | OK | EPG MISSING
-[DOWN] Rudaw TV | DOWN | EPG MISSING
-[OK] Russia-24 | OK | EPG MISSING
-[OK] SABC Lehae | OK | EPG MISSING
-[OK] SABC News | OK | EPG MISSING
-[DOWN] Sadhna Plus News | DOWN | EPG MISSING
-[OK] Sakshi TV | OK | EPG MISSING
-[OK] Salaam TV | OK | EPG MISSING
-[OK] Samay Kolkata | OK | EPG MISSING
-[DOWN] Sathiyam TV | DOWN | EPG MISSING
-[OK] SC Currents | OK | EPG MISSING
-[OK] Scripps News | OK | EPG MISSING
-[OK] Shams TV | OK | EPG MISSING
-[OK] Sky News Arabia | OK | EPG MISSING
-[OK] Sky News Arabia Vertical | OK | EPG MISSING
-[OK] Sky News Extra 1 | OK | EPG MISSING
-[OK] Sky News Extra 2 | OK | EPG MISSING
-[OK] Sky News Extra 3 | OK | EPG MISSING
-[OK] Somoy News TV | OK | EPG MISSING
-[OK] Star Kentrikis Elladas | OK | EPG MISSING
-[OK] Start TV | OK | EPG MISSING
-[OK] STZ TV | OK | EPG MISSING
-[OK] Suceso TV | OK | EPG MISSING
-[OK] Such TV | OK | EPG MISSING
-[OK] Sudarshan News | OK | EPG MISSING
-[OK] Swadesh News | OK | EPG MISSING
-[OK] Swaraj Express SMBC | OK | EPG MISSING
-[OK] Swatantra TV | OK | EPG MISSING
-[OK] Syri | OK | EPG MISSING
-[OK] Syria TV | OK | EPG MISSING
-[OK] T News | OK | EPG MISSING
-[OK] TCM 10 HD | OK | EPG MISSING
-[OK] TeleMoldova + | OK | EPG MISSING
-[DOWN] Telenews TV | DOWN | EPG MISSING
-[OK] Telesur | OK | EPG MISSING
-[OK] Telesur English | OK | EPG MISSING
-[OK] Thanthi TV | OK | EPG MISSING
-[OK] The First TV | OK | EPG MISSING
-[DOWN] The Reuters 60 FAST | DOWN | EPG MISSING
-[OK] The Young Turks | OK | EPG MISSING
-[OK] Times Now Navbharat | OK | EPG MISSING
-[OK] TNP News | OK | EPG MISSING
-[OK] TODAY All Day | OK | EPG MISSING
-[OK] TOI Global | OK | EPG MISSING
-[OK] Tolk | OK | EPG MISSING
-[OK] TOLOnews | OK | EPG MISSING
-[OK] Tonghua TV | OK | EPG MISSING
-[OK] Top News | OK | EPG MISSING
-[OK] Top Stories by Newsy | OK | EPG MISSING
-[DOWN] TRA 2 | DOWN | EPG MISSING
-[OK] Trailers EN | OK | EPG MISSING
-[DOWN] TRT | DOWN | EPG MISSING
-[OK] TRT Arabi | OK | EPG MISSING
-[OK] TRT Haber | OK | EPG MISSING
-[OK] TRT World | OK | EPG MISSING
-[OK] TV A Folha | OK | EPG MISSING
-[OK] TV Arta | OK | EPG MISSING
-[OK] TV Brusque | OK | EPG MISSING
-[OK] TV La Capitale | OK | EPG MISSING
-[OK] TV Modelo | OK | EPG MISSING
-[OK] TV Punjab | OK | EPG MISSING
-[OK] TV Sim Cachoeiro | OK | EPG MISSING
-[OK] TV Sim Colatina | OK | EPG MISSING
-[OK] TV Sim Sao Mateus | OK | EPG MISSING
-[OK] TV Zoom | OK | EPG MISSING
-[DOWN] TV-Nord | DOWN | EPG MISSING
-[OK] TV13 Gujarati | OK | EPG MISSING
-[OK] TV5 Kannada | OK | EPG MISSING
-[OK] TV5 News | OK | EPG MISSING
-[OK] TV9 Bangla | OK | EPG MISSING
-[OK] TV9 Bharatvarsh | OK | EPG MISSING
-[OK] TV9 Gujarati | OK | EPG MISSING
-[OK] TV9 Kannada | OK | EPG MISSING
-[OK] TV9 Marathi | OK | EPG MISSING
-[OK] TV9 Telugu | OK | EPG MISSING
-[OK] TVideoNews | OK | EPG MISSING
-[OK] TVK Stella | OK | EPG MISSING
-[OK] TVP World | OK | EPG MISSING
-[OK] TVR Info | OK | EPG MISSING
-[OK] UMSA TVU LP | OK | EPG MISSING
-[OK] UN Web TV | OK | EPG MISSING
-[OK] UN24 | OK | EPG MISSING
-[OK] UNE TV | OK | EPG MISSING
-[OK] Unifranz | OK | EPG MISSING
-[OK] USA TODAY | OK | EPG MISSING
-[OK] UzReport TV | OK | EPG MISSING
-[OK] V6 News | OK | EPG MISSING
-[OK] Velicham TV | OK | EPG MISSING
-[OK] Vergina TV | OK | EPG MISSING
-[OK] Visir | OK | EPG MISSING
-[OK] VNP | OK | EPG MISSING
-[OK] VoA TV | OK | EPG MISSING
-[OK] VoA TV Persian | OK | EPG MISSING
-[OK] Voice of Lebanon | OK | EPG MISSING
-[OK] W14DK-D 14.2 | OK | EPG MISSING
-[OK] Welat TV | OK | EPG MISSING
-[OK] WFTV 9.1 | OK | EPG MISSING
-[OK] WGAL 8.1 | OK | EPG MISSING
-[OK] WGAL-DT3 | OK | EPG MISSING
-[OK] WGGS-TV 16.2 | OK | EPG MISSING
-[OK] WION | OK | EPG MISSING
-[OK] WJBK 2.1 | OK | EPG MISSING
-[OK] WMAR-TV 2.1 | OK | EPG MISSING
-[OK] WMUR-TV 9.1 | OK | EPG MISSING
-[OK] WTXL-TV 27.1 | OK | EPG MISSING
-[OK] WWAY 3.1 | OK | EPG MISSING
-[OK] WXII-TV 20.1 | OK | EPG MISSING
+[OK] ---LAST UPDATE 30-11-2026 H. 05.22--- | OK | EPG MISSING
 [SKIP] --- MUSICA = RADIO TV --- | Placeholder
-[OK] ---LAST UPDATE 23-11-2026 H. 04.55--- | OK | EPG MISSING
-[OK] 13 Festival | OK | EPG MISSING
-[DOWN] 15+ Music | DOWN | EPG MISSING
-[OK] 3ABN Praise Him Music Network | OK | EPG MISSING
-[DOWN] 4 Fun TV | DOWN | EPG MISSING
-[DOWN] 4 Music | DOWN | EPG MISSING
-[OK] 4Kurd | OK | EPG MISSING
-[OK] 51 Radio TV | OK | EPG MISSING
-[OK] 51 Radio TV (480p) [Geo-blocked] | OK | EPG MISSING
-[OK] 7 RadioVisione | OK | EPG MISSING
-[OK] 7 YOU & ME | OK | EPG MISSING
-[OK] 70-80 TV | OK | EPG MISSING
-[DOWN] 88 Stereo | DOWN | EPG MISSING
-[OK] 98.1 Pearl FM | OK | EPG MISSING
-[OK] 9X Jhakaas | OK | EPG MISSING
-[OK] 9X Tashan | OK | EPG MISSING
-[OK] 9XM | OK | EPG MISSING
-[OK] A2i Music | OK | EPG MISSING
-[OK] Abdulmajeed Abdullah | OK | EPG MISSING
-[OK] Activa TV | OK | EPG MISSING
-[OK] AE Radio TV | OK | EPG MISSING
-[OK] AFN TV | OK | EPG MISSING
-[OK] Aghani Aghani TV | OK | EPG MISSING
-[OK] Alcance FM PLAY TV | OK | EPG MISSING
-[DOWN] AMC | DOWN | EPG MISSING
-[DOWN] AMusic Channel | DOWN | EPG MISSING
-[OK] Antenne Kaernten | OK | EPG MISSING
-[OK] Antenne Steiermark | OK | EPG MISSING
-[OK] ATN Music | OK | EPG MISSING
-[OK] Atomic Academy TV | OK | EPG MISSING
-[OK] Atomic TV | OK | EPG MISSING
-[OK] Avang TV | OK | EPG MISSING
-[OK] Azahares Radiovisual Multimedia | OK | EPG MISSING
-[OK] Balle Balle | OK | EPG MISSING
-[OK] Baraza TV | OK | EPG MISSING
-[OK] Baraza TV Deep House | OK | EPG MISSING
-[OK] Baraza TV Relaxing | OK | EPG MISSING
-[OK] Beats Radio | OK | EPG MISSING
-[OK] BEATTV | OK | EPG MISSING
-[OK] Bel RTL | OK | EPG MISSING
-[OK] Best of Dance TV | OK | EPG MISSING
-[OK] Bibel TV Musik | OK | EPG MISSING
-[OK] BIZ Music | OK | EPG MISSING
-[DOWN] BOKTV | DOWN | EPG MISSING
-[OK] BPX TV Radio | OK | EPG MISSING
-[OK] BTB Music | OK | EPG MISSING
-[DOWN] Cadena Elite | DOWN | EPG MISSING
-[OK] California Music Channel | OK | EPG MISSING
-[OK] Calimafm | OK | EPG MISSING
-[OK] Canal Clave | OK | EPG MISSING
-[OK] City Eden Meditation Music | OK | EPG MISSING
-[OK] City TV | OK | EPG MISSING
-[OK] CKNO-FM | OK | EPG MISSING
-[OK] Clubbing TV France | OK | EPG MISSING
-[OK] CMC TV | OK | EPG MISSING
-[OK] Company TV | OK | EPG MISSING
-[OK] Conecta TV | OK | EPG MISSING
-[OK] Cool FM 98.9 | OK | EPG MISSING
-[OK] Cumbia Mix | OK | EPG MISSING
-[OK] Dance FM | OK | EPG MISSING
-[OK] Dance Television | OK | EPG MISSING
-[OK] DanceTV Algorhythm | OK | EPG MISSING
-[OK] DanceTV Deep House District | OK | EPG MISSING
-[DOWN] DanceTV EDM Mainstage | DOWN | EPG MISSING
-[OK] DanceTV House Floor | OK | EPG MISSING
-[DOWN] DanceTV Minimal Tech | DOWN | EPG MISSING
-[OK] DanceTV Techno Warehouse | OK | EPG MISSING
-[OK] DASDING 90.8 | OK | EPG MISSING
-[OK] DBM TV | OK | EPG MISSING
-[OK] Deluxe Dance | OK | EPG MISSING
-[OK] Deluxe Music | OK | EPG MISSING
-[OK] Deluxe Rap | OK | EPG MISSING
-[OK] Dismar Radio TV | OK | EPG MISSING
-[OK] DMF | OK | EPG MISSING
-[OK] EBS Musika | OK | EPG MISSING
-[OK] El Radio 9090 FM | OK | EPG MISSING
-[DOWN] El Sol Network TV | DOWN | EPG MISSING
-[OK] Ellinikos FM | OK | EPG MISSING
-[DOWN] EnerGeek Radio | DOWN | EPG MISSING
-[OK] Extra TV | OK | EPG MISSING
-[OK] Fabulosa Estereo 100.5 FM | OK | EPG MISSING
-[OK] Falastini TV | OK | EPG MISSING
-[DOWN] Farra Play | DOWN | EPG MISSING
-[DOWN] Finest TV | DOWN | EPG MISSING
-[OK] FM ITALIA | OK | EPG MISSING
-[OK] FM Mundo | OK | EPG MISSING
-[OK] FMTV | OK | EPG MISSING
-[OK] FomixTV | OK | EPG MISSING
-[OK] Fon Music | OK | EPG MISSING
-[OK] FTV | OK | EPG MISSING
-[OK] Fuego TV | OK | EPG MISSING
-[OK] FUSION TV | OK | EPG MISSING
-[OK] GEM Mifa | OK | EPG MISSING
-[OK] GEM Mifa + | OK | EPG MISSING
-[DOWN] Gex TV | DOWN | EPG MISSING
-[OK] Gigant FM | OK | EPG MISSING
-[DOWN] GO TV | DOWN | EPG MISSING
-[DOWN] Gugak TV | DOWN | EPG MISSING
-[OK] HEi Now | OK | EPG MISSING
-[OK] High Vision TV | OK | EPG MISSING
-[DOWN] Hitradio O3 | DOWN | EPG MISSING
-[OK] HMI PROMZ NEWS | OK | EPG MISSING
-[OK] Hype Visual Radio | OK | EPG MISSING
-[OK] Identite Tele Caraibes | OK | EPG MISSING
-[OK] Imagen FM 105.1 | OK | EPG MISSING
-[OK] Impact TV Dance | OK | EPG MISSING
-[OK] Impact TV Manele | OK | EPG MISSING
-[OK] Infinita TV | OK | EPG MISSING
-[OK] IQ Channel | OK | EPG MISSING
-[OK] Isai Aruvi | OK | EPG MISSING
-[OK] Ivoire Channel | OK | EPG MISSING
-[OK] Jeddah Radio | OK | EPG MISSING
-[OK] JooMusic | OK | EPG MISSING
-[OK] Jordan Songs | OK | EPG MISSING
-[OK] JRTV Jarviradio | OK | EPG MISSING
-[DOWN] Juice TV | DOWN | EPG MISSING
-[OK] KandelaTV | OK | EPG MISSING
-[OK] Kayhan TV | OK | EPG MISSING
-[OK] Kiss Kiss Napoli TV | OK | EPG MISSING
-[OK] Kiss Kiss TV | OK | EPG MISSING
-[OK] Kiss TV | OK | EPG MISSING
-[OK] Klape i Tambure TV | OK | EPG MISSING
-[DOWN] KpopTV Play | DOWN | EPG MISSING
-[OK] Kronehit | OK | EPG MISSING
-[DOWN] La Cantina Memorias | DOWN | EPG MISSING
-[OK] La Fabulosa TV | OK | EPG MISSING
-[OK] La Hermandad Salsera | OK | EPG MISSING
-[OK] La Kalle | OK | EPG MISSING
-[DOWN] La Mega Mundial | DOWN | EPG MISSING
-[OK] LA MIA TV | OK | EPG MISSING
-[OK] La Morada Radio TV | OK | EPG MISSING
-[OK] La Perla Radio TV | OK | EPG MISSING
-[OK] La Que Buena Atlanta | OK | EPG MISSING
-[OK] La Top 102.9 | OK | EPG MISSING
-[OK] La Top 107.7 | OK | EPG MISSING
-[OK] La Voz del Tropico | OK | EPG MISSING
-[OK] La-X | OK | EPG MISSING
-[OK] Latin Zone | OK | EPG MISSING
-[OK] Lausitzwelle | OK | EPG MISSING
-[OK] Lingkar TV | OK | EPG MISSING
-[OK] LiraTV | OK | EPG MISSING
-[DOWN] Littoral FM TV | DOWN | EPG MISSING
-[OK] Live99FM | OK | EPG MISSING
-[OK] Lobo TV | OK | EPG MISSING
-[OK] Look Thoong TV | OK | EPG MISSING
-[OK] LRT Klasika | OK | EPG MISSING
-[OK] LRT Opus | OK | EPG MISSING
-[OK] M-1 | OK | EPG MISSING
-[OK] m2o TV | OK | EPG MISSING
-[OK] Madras FM TV | OK | EPG MISSING
-[OK] Magic TV | OK | EPG MISSING
-[OK] Makao TV | OK | EPG MISSING
-[DOWN] Marina TV | DOWN | EPG MISSING
-[OK] Mas FM | OK | EPG MISSING
-[OK] MasMusica FM | OK | EPG MISSING
-[OK] Match Music | OK | EPG MISSING
-[OK] MBC America | OK | EPG MISSING
-[OK] MBC FM | OK | EPG MISSING
-[OK] MBC Loud | OK | EPG MISSING
-[OK] MCN6 Music Channel | OK | EPG MISSING
-[DOWN] Melodie TV | DOWN | EPG MISSING
-[OK] Melody FM | OK | EPG MISSING
-[DOWN] Memorias del Corazon | DOWN | EPG MISSING
-[DOWN] Memorias FM Pop Latino | DOWN | EPG MISSING
-[DOWN] Memorias TV Classic | DOWN | EPG MISSING
-[DOWN] Memorias TV Tropical | DOWN | EPG MISSING
-[OK] Metropoli Medios TV | OK | EPG MISSING
-[OK] Miel TV | OK | EPG MISSING
-[OK] Mohammed Abdo | OK | EPG MISSING
-[OK] Molahits TV | OK | EPG MISSING
-[DOWN] Mooz Dance | DOWN | EPG MISSING
-[OK] Mosaique FM | OK | EPG MISSING
-[OK] Music India | OK | EPG MISSING
-[OK] Music Information Channel | OK | EPG MISSING
-[OK] Music TV Granada | OK | EPG MISSING
-[OK] Muz Soyuz | OK | EPG MISSING
-[OK] Muz-TV | OK | EPG MISSING
-[OK] Muzangala TV | OK | EPG MISSING
-[OK] My Gospel TV | OK | EPG MISSING
-[OK] Nande Portetepe TV | OK | EPG MISSING
-[OK] Navahang TV | OK | EPG MISSING
-[OK] Nidae AlIslam Radio | OK | EPG MISSING
-[OK] Now 70s | OK | EPG MISSING
-[OK] NOW 70s | OK | EPG MISSING
-[OK] Now 80s | OK | EPG MISSING
-[OK] NOW 80s | OK | EPG MISSING
-[OK] Now 90s & 00s | OK | EPG MISSING
-[OK] NOW Rock | OK | EPG MISSING
-[OK] NOW Rock | OK | EPG MISSING
-[OK] NPC Radio e TV | OK | EPG MISSING
-[OK] Nueva Vida FM | OK | EPG MISSING
-[OK] Number 1 Ask | OK | EPG MISSING
-[OK] Number 1 Damar | OK | EPG MISSING
-[OK] Number 1 Dance | OK | EPG MISSING
-[OK] Number 1 TV | OK | EPG MISSING
-[OK] Ocko | OK | EPG MISSING
-[OK] Ocko Expres | OK | EPG MISSING
-[OK] Ocko Gold | OK | EPG MISSING
-[OK] ON FM | OK | EPG MISSING
-[OK] Onda 15 TV | OK | EPG MISSING
-[OK] Onda Valencia TV | OK | EPG MISSING
-[OK] Onda Web Radio | OK | EPG MISSING
-[OK] Ondambiental TV | OK | EPG MISSING
-[OK] One TV | OK | EPG MISSING
-[OK] OneFM | OK | EPG MISSING
-[OK] Orange Bangla TV | OK | EPG MISSING
-[OK] P2M TV | OK | EPG MISSING
-[OK] Panik TV | OK | EPG MISSING
-[OK] Panorama FM | OK | EPG MISSING
-[OK] Parranda Vallenata | OK | EPG MISSING
-[OK] Peppers TV | OK | EPG MISSING
-[OK] Persiana Folk | OK | EPG MISSING
-[OK] Persiana Nostalgia | OK | EPG MISSING
-[OK] Planet 100.9 FM | OK | EPG MISSING
-[OK] PMC | OK | EPG MISSING
-[OK] PMC Royale | OK | EPG MISSING
-[OK] POP World TV | OK | EPG MISSING
-[OK] Power 101.7 FM | OK | EPG MISSING
-[OK] Power Dance | OK | EPG MISSING
-[OK] Power Hit Radio | OK | EPG MISSING
-[OK] Power Love | OK | EPG MISSING
-[OK] PowerTurk Akustik | OK | EPG MISSING
-[DOWN] PowerTurk Slow | DOWN | EPG MISSING
-[OK] PowerTurk Taptaze | OK | EPG MISSING
-[DOWN] PRIDEtv LATAM | DOWN | EPG MISSING
-[OK] PTC Chakde | OK | EPG MISSING
-[OK] PTC Music | OK | EPG MISSING
-[OK] PTC Music | OK | EPG MISSING
-[OK] Public Music | OK | EPG MISSING
-[OK] Punjabi Hits | OK | EPG MISSING
-[OK] Qello Concerts by Stingray | OK | EPG MISSING
-[OK] Qello Concerts by Stingray | OK | EPG MISSING
-[OK] Qwest TV | OK | EPG MISSING
-[OK] Qwest TV Jazz & Beyond | OK | EPG MISSING
-[OK] R101 TV | OK | EPG MISSING
-[OK] R101 TV | OK | EPG MISSING
-[OK] R101 TV | OK | EPG MISSING
-[OK] Radio 105 TV | OK | EPG MISSING
-[OK] Radio 24 | OK | EPG MISSING
-[OK] Radio 3M InBlu | OK | EPG MISSING
-[OK] Radio 51 TV (480p) [Geo-blocked] | OK | EPG MISSING
-[OK] Radio 80 - Rovereto (TN) | OK | EPG MISSING
+[OK] ---LAST UPDATE 30-11-2026 H. 05.22--- | OK | EPG MISSING
 [OK] Radio Bianconera TV | OK | EPG MISSING
-[OK] Radio Birikina Tv | OK | EPG MISSING
-[OK] Radio Bonita 106.7 | OK | EPG MISSING
-[OK] Radio Brianza TV | OK | EPG MISSING
-[OK] Radio Bruno Tv | OK | EPG MISSING
-[OK] Radio Capital | OK | EPG MISSING
-[OK] Radio Capital TiVu | OK | EPG MISSING
-[OK] Radio Carnaval TV | OK | EPG MISSING
-[OK] Radio Ciudad 98.9 FM TV | OK | EPG MISSING
-[OK] Radio Company TV | OK | EPG MISSING
-[OK] Radio Conexion Web TV | OK | EPG MISSING
-[OK] Radio Contact | OK | EPG MISSING
-[OK] Radio Cuenca Estereo | OK | EPG MISSING
-[OK] RADIO DISCOunt TV | OK | EPG MISSING
-[OK] Radio Fx Net | OK | EPG MISSING
-[OK] Radio Hit FM TV | OK | EPG MISSING
-[OK] Radio Ibiza | OK | EPG MISSING
-[OK] Radio Ideal | OK | EPG MISSING
-[OK] Radio Immagine Tv | OK | EPG MISSING
-[OK] Radio Italia Cina TV | OK | EPG MISSING
-[OK] Radio Italia Trend TV | OK | EPG MISSING
-[OK] Radio Italia TV | OK | EPG MISSING
-[OK] Radio JND | OK | EPG MISSING
-[OK] Radio Karolina TV | OK | EPG MISSING
-[OK] Radio Libertà | OK | EPG MISSING
-[OK] Radio Lola TV | OK | EPG MISSING
-[DOWN] Radio Mambo TV | DOWN | EPG MISSING
-[OK] Radio Master | OK | EPG MISSING
-[OK] Radio Monte Kronio Tv (R.M.K.) | OK | EPG MISSING
-[OK] Radio Montecarlo TV | OK | EPG MISSING
-[OK] Radio Monumental TV | OK | EPG MISSING
-[OK] Radio Norba TV | OK | EPG MISSING
-[OK] Radio Piter Pan TV | OK | EPG MISSING
-[OK] Radio Piter Pan Tv | OK | EPG MISSING
-[OK] Radio Radio TV | OK | EPG MISSING
-[OK] Radio Radio Tv | OK | EPG MISSING
-[OK] Radio Radiosa Tv | OK | EPG MISSING
-[OK] Radio RAM | OK | EPG MISSING
-[OK] Radio Realpolitik | OK | EPG MISSING
-[OK] Radio Roma Television | OK | EPG MISSING
-[OK] Radio San Cristobal 88.7 FM | OK | EPG MISSING
-[OK] Radio SWH TV | OK | EPG MISSING
-[OK] Radio Taormina Sicilia | OK | EPG MISSING
-[OK] Radio Tele Hit | OK | EPG MISSING
-[OK] Radio Tropical | OK | EPG MISSING
-[DOWN] Radio TV Sal One | DOWN | EPG MISSING
-[OK] Radio TV Serda | OK | EPG MISSING
-[DOWN] Radio Weser TV Bremen | DOWN | EPG MISSING
-[OK] Radio Zeta | OK | EPG MISSING
-[OK] Radiofreccia | OK | EPG MISSING
-[DOWN] Radionorba TV | DOWN | EPG MISSING
-[OK] Raj Musix Tamil | OK | EPG MISSING
-[OK] Raj Musix Telugu | OK | EPG MISSING
-[DOWN] Rararadio | DOWN | EPG MISSING
-[OK] Rashid AlMajed | OK | EPG MISSING
-[OK] RDS Social TV | OK | EPG MISSING
-[OK] RDS Social TV | OK | EPG MISSING
-[OK] RDS Social TV | OK | EPG MISSING
-[OK] Retro Music TV | OK | EPG MISSING
-[OK] Retro Plus 2 | OK | EPG MISSING
-[OK] Reyali | OK | EPG MISSING
-[OK] RFPtv | OK | EPG MISSING
-[OK] RHT Guadeloupe | OK | EPG MISSING
-[OK] Ritmo 80 | OK | EPG MISSING
-[OK] RJTV | OK | EPG MISSING
-[OK] Rock TV | OK | EPG MISSING
-[OK] RTL 102.5 Best | OK | EPG MISSING
-[OK] RTL 102.5 Bro&Sis | OK | EPG MISSING
-[OK] RTL 102.5 Bro&Sis | OK | EPG MISSING
-[OK] RTL 102.5 Caliente | OK | EPG MISSING
-[OK] RTL 102.5 Disco | OK | EPG MISSING
-[OK] RTL 102.5 Disco | OK | EPG MISSING
-[OK] RTL 102.5 Napule | OK | EPG MISSING
-[OK] RTL 102.5 Napulè | OK | EPG MISSING
-[OK] RTL 102.5 Romeo & Juliet | OK | EPG MISSING
-[OK] RTL 102.5 Traffic | OK | EPG MISSING
-[OK] RTL 102.5 TV | OK | EPG MISSING
-[OK] RTL Gold | OK | EPG MISSING
-[OK] RTV Vida | OK | EPG MISSING
-[DOWN] Salsa Gorda Television | DOWN | EPG MISSING
-[OK] Sana Plus | OK | EPG MISSING
-[OK] Sangeet Bangla | OK | EPG MISSING
-[OK] Sangeet Bhojpuri | OK | EPG MISSING
-[OK] Sangeet Marathi | OK | EPG MISSING
-[OK] Shemaroo Filmi Gaane | OK | EPG MISSING
-[OK] Siembra TV | OK | EPG MISSING
-[OK] Sky Folk TV | OK | EPG MISSING
-[OK] Sol Musica | OK | EPG MISSING
-[OK] Solo Bailalo | OK | EPG MISSING
-[OK] Songdew TV | OK | EPG MISSING
-[OK] SONGTV Russia | OK | EPG MISSING
-[OK] SOY Plancha TV | OK | EPG MISSING
-[OK] SpektraTV | OK | EPG MISSING
-[OK] Spirit TV | OK | EPG MISSING
-[OK] Star 101 FM | OK | EPG MISSING
-[OK] Steelbird Music | OK | EPG MISSING
-[OK] Stingray Classic Rock | OK | EPG MISSING
-[OK] Stingray Classica | OK | EPG MISSING
-[OK] Stingray CMusic | OK | EPG MISSING
-[OK] Stingray DJAZZ | OK | EPG MISSING
-[OK] Stingray Easy Listening | OK | EPG MISSING
-[OK] Stingray Euro Hits | OK | EPG MISSING
-[OK] Stingray Everything '80s | OK | EPG MISSING
-[OK] Stingray Flashback 70's | OK | EPG MISSING
-[OK] Stingray Greatest Hits | OK | EPG MISSING
-[OK] Stingray Greatest Hits | OK | EPG MISSING
-[OK] Stingray Greatest Holiday Hits | OK | EPG MISSING
-[OK] Stingray Hit List | OK | EPG MISSING
-[OK] Stingray Hitlist | OK | EPG MISSING
-[OK] Stingray Holidayscapes | OK | EPG MISSING
-[OK] Stingray Hot Country | OK | EPG MISSING
-[OK] Stingray Jukebox Oldies | OK | EPG MISSING
-[OK] Stingray Karaoke | OK | EPG MISSING
-[OK] Stingray Naturescape | OK | EPG MISSING
-[OK] Stingray Naturescape | OK | EPG MISSING
-[OK] Stingray Nothin' But 90s | OK | EPG MISSING
-[OK] Stingray Pop Adult | OK | EPG MISSING
-[OK] Stingray Remember the 80s | OK | EPG MISSING
-[OK] Stingray Remember the 80s | OK | EPG MISSING
-[OK] Stingray Rock Alternative | OK | EPG MISSING
-[OK] Stingray Romance Latino | OK | EPG MISSING
-[OK] Stingray Smooth Jazz | OK | EPG MISSING
-[OK] Stingray Soul Storm | OK | EPG MISSING
-[OK] Stingray The Spa | OK | EPG MISSING
-[OK] Stingray Today's K-Pop | OK | EPG MISSING
-[OK] Stingray Today's Latin Pop | OK | EPG MISSING
-[OK] Stingray Urban Beat | OK | EPG MISSING
-[OK] Strana FM | OK | EPG MISSING
-[OK] Stryk TV | OK | EPG MISSING
-[OK] STZ Telebista | OK | EPG MISSING
-[OK] Super Q Panama | OK | EPG MISSING
-[OK] Supermusica TV | OK | EPG MISSING
-[OK] T2 TV | OK | EPG MISSING
-[DOWN] Tarab | DOWN | EPG MISSING
-[OK] TDI Radio TV | OK | EPG MISSING
-[OK] Tele Dominicana TV | OK | EPG MISSING
-[OK] Tele Zoukla | OK | EPG MISSING
-[OK] Tele7music | OK | EPG MISSING
-[OK] Tezaur TV | OK | EPG MISSING
-[OK] The Country Network | OK | EPG MISSING
-[OK] Tiankov Folk | OK | EPG MISSING
-[OK] Tiankov Orient Folk | OK | EPG MISSING
-[OK] TikTok Radio Brasil | OK | EPG MISSING
-[OK] TMA | OK | EPG MISSING
-[OK] Today Radio | OK | EPG MISSING
-[OK] Topical Moon RD | OK | EPG MISSING
-[OK] Topical Moon RD | OK | EPG MISSING
-[OK] Totalmusic | OK | EPG MISSING
-[OK] Totalmusic 2000s | OK | EPG MISSING
-[OK] Totalmusic 80s | OK | EPG MISSING
-[OK] Totalmusic Concerts | OK | EPG MISSING
-[OK] Totalmusic Dance | OK | EPG MISSING
-[OK] Trace Brazuca | OK | EPG MISSING
-[OK] Trace Gospel | OK | EPG MISSING
-[OK] Trace Latina | OK | EPG MISSING
-[OK] Trace UK | OK | EPG MISSING
-[OK] Trace Urban | OK | EPG MISSING
-[OK] Tropi Q 99.7 FM | OK | EPG MISSING
-[DOWN] Tropical Music TV | DOWN | EPG MISSING
-[OK] TRT Muzik | OK | EPG MISSING
-[OK] Tunes 6 | OK | EPG MISSING
-[OK] Turbo Mix Radio TV | OK | EPG MISSING
-[OK] TV Exitos | OK | EPG MISSING
-[OK] TVOMIX | OK | EPG MISSING
-[OK] TVR Folclor | OK | EPG MISSING
-[OK] TVS Music Network | OK | EPG MISSING
-[OK] TVUNO | OK | EPG MISSING
-[OK] Urbano TV | OK | EPG MISSING
-[OK] V2BEAT TV | OK | EPG MISSING
-[OK] Vaanavil TV | OK | EPG MISSING
-[DOWN] Vallenato Internacional | DOWN | EPG MISSING
-[OK] VAM TV | OK | EPG MISSING
-[OK] Vantage Dance | OK | EPG MISSING
-[OK] Vantage Music | OK | EPG MISSING
-[OK] Vantage Music UK | OK | EPG MISSING
-[OK] Vantage Rock | OK | EPG MISSING
-[OK] Vevo '70s | OK | EPG MISSING
-[OK] Vevo '80s | OK | EPG MISSING
-[OK] Vevo '90s | OK | EPG MISSING
-[DOWN] Vevo 2K | DOWN | EPG MISSING
-[DOWN] Vevo Country | DOWN | EPG MISSING
-[OK] Vevo Hip Hop | OK | EPG MISSING
-[OK] Vevo Latino | OK | EPG MISSING
-[OK] Vevo Pop | OK | EPG MISSING
-[OK] Vevo R&B | OK | EPG MISSING
-[DOWN] Vevo Retro Rock | DOWN | EPG MISSING
-[DOWN] Video Tour Channel | DOWN | EPG MISSING
-[OK] Vintage Music | OK | EPG MISSING
-[OK] Vintage Radio Tv | OK | EPG MISSING
-[DOWN] Virgin Radio | DOWN | EPG MISSING
-[OK] Virgin Radio TV | OK | EPG MISSING
-[OK] Vision Television | OK | EPG MISSING
-[OK] Visual Radio | OK | EPG MISSING
-[OK] Volksmusik TV | OK | EPG MISSING
-[OK] Vos y TV | OK | EPG MISSING
-[OK] WOX TV | OK | EPG MISSING
-[OK] WVCU-LP | OK | EPG MISSING
-[OK] XITE 90's Throwback | OK | EPG MISSING
-[OK] XITE Celebrates | OK | EPG MISSING
-[OK] XITE Classic Country | OK | EPG MISSING
-[OK] XITE Hits Germany | OK | EPG MISSING
-[OK] XITE Hits Netherlands | OK | EPG MISSING
-[OK] XITE Hits UK | OK | EPG MISSING
-[OK] XITE Just Chill | OK | EPG MISSING
-[OK] XITE Nuevo Latino | OK | EPG MISSING
-[OK] XITE Reggae Vibes | OK | EPG MISSING
-[OK] XITE Rock x Metal US | OK | EPG MISSING
-[OK] XITE Siempre Latino | OK | EPG MISSING
-[OK] XPTV1 | OK | EPG MISSING
-[OK] YRF Music | OK | EPG MISSING
-[OK] ZB Music | OK | EPG MISSING
-[OK] Zerouno Tv Music | OK | EPG MISSING
-[OK] ZFM Zoetermeer TV | OK | EPG MISSING
-[OK] Zo'r TV | OK | EPG MISSING
-[OK] Zoom | OK | EPG MISSING
-[OK] Музыка 1 International | OK | EPG MISSING
-[OK] Музыка Кино International | OK | EPG MISSING
 [SKIP] --- RAKUTEN TV ITALIA --- | Placeholder
-[OK] ---LAST UPDATE 23-11-2026 H. 05.57--- | OK | EPG MISSING
+[OK] ---LAST UPDATE 30-11-2026 H. 06.27--- | OK | EPG MISSING
 [SKIP] --- PLEX TV --- | Placeholder
-[OK] ---LAST UPDATE 23-11-2026 H. 04.21--- | OK | EPG MISSING
+[OK] ---LAST UPDATE 30-11-2026 H. 04.48--- | OK | EPG MISSING
 [OK] Qello Concerts | OK | EPG MISSING
 [OK] Movie Music by Stingray | OK | EPG MISSING
 [OK] Stingray Classica Stream | OK | EPG MISSING
@@ -2695,8 +1276,8 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Baía de Cascais | OK | EPG MISSING
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
-[DOWN] cam.indikom.ru/2 | DOWN | EPG MISSING
-[OK] cam.indikom.ru/9 | OK | EPG MISSING
+[OK] cam.indikom.ru/2 | OK | EPG MISSING
+[DOWN] cam.indikom.ru/9 | DOWN | EPG MISSING
 [OK] cam.indikom.ru/26 | OK | EPG MISSING
 [OK] cam.indikom.ru/59 | OK | EPG MISSING
 [OK] cam.indikom.ru/63 | OK | EPG MISSING
@@ -2910,7 +1491,7 @@ Generated: 2026-11-30 06:50 UTC
 [OK] USA - Estes Park | OK | EPG MISSING
 [OK] USA - feeder | OK | EPG MISSING
 [DOWN] USA - Kure Beach | DOWN | EPG MISSING
-[DOWN] USA - Platypus | DOWN | EPG MISSING
+[OK] USA - Platypus | OK | EPG MISSING
 [DOWN] USA - Southport | DOWN | EPG MISSING
 [DOWN] USA - Southport | DOWN | EPG MISSING
 [DOWN] USA - Southport 2 | DOWN | EPG MISSING
@@ -2930,25 +1511,25 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Zambujeira do Mar | OK | EPG MISSING
 [DOWN] Абакан 1 | DOWN | EPG MISSING
 [OK] Абакан 2 | OK | EPG MISSING
+[DOWN] Абакан 3 | DOWN | EPG MISSING
 [OK] Абакан 3 | OK | EPG MISSING
-[OK] Абакан 3 | OK | EPG MISSING
-[OK] Абакан 4 | OK | EPG MISSING
-[OK] Абакан 4 | OK | EPG MISSING
+[DOWN] Абакан 4 | DOWN | EPG MISSING
+[DOWN] Абакан 4 | DOWN | EPG MISSING
 [DOWN] Абакан 5 | DOWN | EPG MISSING
-[OK] Абакан 5 | OK | EPG MISSING
+[DOWN] Абакан 5 | DOWN | EPG MISSING
+[DOWN] Абакан 6 | DOWN | EPG MISSING
 [OK] Абакан 6 | OK | EPG MISSING
-[OK] Абакан 6 | OK | EPG MISSING
-[OK] Абакан 7 | OK | EPG MISSING
+[DOWN] Абакан 7 | DOWN | EPG MISSING
 [DOWN] Абакан 8 | DOWN | EPG MISSING
 [DOWN] Абакан 9 | DOWN | EPG MISSING
 [OK] Абакан 10 | OK | EPG MISSING
-[OK] Абакан 11 | OK | EPG MISSING
-[OK] Абакан 12 | OK | EPG MISSING
+[DOWN] Абакан 11 | DOWN | EPG MISSING
+[DOWN] Абакан 12 | DOWN | EPG MISSING
 [OK] Абакан 13 | OK | EPG MISSING
-[OK] Абакан 14 | OK | EPG MISSING
-[DOWN] Алматы - ГК Шымбулак 1 | DOWN | EPG MISSING
-[DOWN] Алматы - ГК Шымбулак 4 | DOWN | EPG MISSING
-[DOWN] Алматы - ГК Шымбулак 5 | DOWN | EPG MISSING
+[DOWN] Абакан 14 | DOWN | EPG MISSING
+[OK] Алматы - ГК Шымбулак 1 | OK | EPG MISSING
+[OK] Алматы - ГК Шымбулак 4 | OK | EPG MISSING
+[OK] Алматы - ГК Шымбулак 5 | OK | EPG MISSING
 [OK] Апатиты 1 | OK | EPG MISSING
 [OK] Апатиты 3 | OK | EPG MISSING
 [OK] Апатиты 4 | OK | EPG MISSING
@@ -2999,7 +1580,7 @@ Generated: 2026-11-30 06:50 UTC
 [DOWN] Всеволожск - мкр.Южный | DOWN | EPG MISSING
 [DOWN] Всеволожск - мкр.Южный 1 | DOWN | EPG MISSING
 [OK] Гай 1 | OK | EPG MISSING
-[OK] Гай 2 | OK | EPG MISSING
+[DOWN] Гай 2 | DOWN | EPG MISSING
 [OK] Гай 3 | OK | EPG MISSING
 [DOWN] Глазов | DOWN | EPG MISSING
 [DOWN] Екатеринбург 4 | DOWN | EPG MISSING
@@ -3009,15 +1590,15 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Испания 8 | OK | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
-[DOWN] Кингисепп 2 | DOWN | EPG MISSING
 [OK] Кингисепп 2 | OK | EPG MISSING
-[DOWN] Кингисепп 4 | DOWN | EPG MISSING
+[OK] Кингисепп 2 | OK | EPG MISSING
+[OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Киржач 1 | OK | EPG MISSING
 [OK] Киржач 2 | OK | EPG MISSING
 [OK] Киржач 3 | OK | EPG MISSING
 [OK] Киржач 4 | OK | EPG MISSING
-[OK] Киржач 5 | OK | EPG MISSING
+[DOWN] Киржач 5 | DOWN | EPG MISSING
 [OK] Киржач 6 | OK | EPG MISSING
 [OK] Киржач 7 | OK | EPG MISSING
 [OK] Красноярск - Бобровый Лог 1 | OK | EPG MISSING
@@ -3025,10 +1606,10 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Красноярск - Бобровый Лог 8 | OK | EPG MISSING
 [OK] Красноярск - Бобровый Лог 9 | OK | EPG MISSING
 [OK] Красноярск 5 | OK | EPG MISSING
-[DOWN] Красноярск 8 | DOWN | EPG MISSING
+[OK] Красноярск 8 | OK | EPG MISSING
 [DOWN] Красноярск 10 | DOWN | EPG MISSING
 [OK] Красноярск 12 | OK | EPG MISSING
-[OK] Красноярск 15 | OK | EPG MISSING
+[DOWN] Красноярск 15 | DOWN | EPG MISSING
 [OK] Кузбасс 2 | OK | EPG MISSING
 [OK] Литва - Вильнюс | OK | EPG MISSING
 [OK] Литва - Вильнюс 3 | OK | EPG MISSING
@@ -3089,11 +1670,11 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Мытищи - ул.В.Волошиной | OK | EPG MISSING
 [OK] Мытищи - ул.Мира.Дворец Культуры | OK | EPG MISSING
 [OK] Мытищи - ул.Трудовая | OK | EPG MISSING
-[DOWN] Мытищи 1 | DOWN | EPG MISSING
+[OK] Мытищи 1 | OK | EPG MISSING
 [OK] Мытищи 2 | OK | EPG MISSING
 [OK] Мытищи 4 | OK | EPG MISSING
 [OK] Мытищи 8 | OK | EPG MISSING
-[DOWN] Мытищи 9 | DOWN | EPG MISSING
+[OK] Мытищи 9 | OK | EPG MISSING
 [DOWN] Назарово 2 | DOWN | EPG MISSING
 [OK] Назарово 3 | OK | EPG MISSING
 [DOWN] Назарово 5 | DOWN | EPG MISSING
@@ -3115,7 +1696,7 @@ Generated: 2026-11-30 06:50 UTC
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр | DOWN | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр 2 | DOWN | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр 2 | DOWN | EPG MISSING
-[OK] Одинцово 3 | OK | EPG MISSING
+[DOWN] Одинцово 3 | DOWN | EPG MISSING
 [OK] Оренбург 1 | OK | EPG MISSING
 [OK] Оренбург 2 | OK | EPG MISSING
 [OK] Оренбург 3 | OK | EPG MISSING
@@ -3128,7 +1709,7 @@ Generated: 2026-11-30 06:50 UTC
 [OK] Орск 4 | OK | EPG MISSING
 [OK] Орск 5 | OK | EPG MISSING
 [OK] Орск 7 | OK | EPG MISSING
-[OK] Орск 9 | OK | EPG MISSING
+[DOWN] Орск 9 | DOWN | EPG MISSING
 [OK] Орск 10 | OK | EPG MISSING
 [OK] Орск 11 | OK | EPG MISSING
 [OK] Орск 11 | OK | EPG MISSING
@@ -3215,7 +1796,7 @@ Generated: 2026-11-30 06:50 UTC
 [OK] США - Морской лев | OK | EPG MISSING
 [OK] США - Пингвины 2 | OK | EPG MISSING
 [OK] США - Рифы | OK | EPG MISSING
-[DOWN] США - Утконос | DOWN | EPG MISSING
+[OK] США - Утконос | OK | EPG MISSING
 [OK] Тверь - Компьютерия 1 | OK | EPG MISSING
 [OK] Тверь - Компьютерия 2 | OK | EPG MISSING
 [OK] Тверь - Компьютерия 3 | OK | EPG MISSING
@@ -3282,28 +1863,28 @@ Generated: 2026-11-30 06:50 UTC
 [OK] 安徽-黄山卧云峰 | OK | EPG MISSING
 [OK] 安徽-黄山始信新道 | OK | EPG MISSING
 [OK] 安徽-黄山排云亭 | OK | EPG MISSING
-[OK] 安徽-黄山飞来石 | OK | EPG MISSING
-[OK] 安徽-黟县芦村远眺 | OK | EPG MISSING
+[DOWN] 安徽-黄山飞来石 | DOWN | EPG MISSING
+[DOWN] 安徽-黟县芦村远眺 | DOWN | EPG MISSING
 [OK] 山东-南天门 | OK | EPG MISSING
 [OK] 山东-太平岭 | OK | EPG MISSING
 [OK] 山东-泰山主峰 | OK | EPG MISSING
 [OK] 山东-泰山十八盘 | OK | EPG MISSING
 [OK] 山东-泰山大观峰 | OK | EPG MISSING
 [OK] 山东-泰山玉皇顶 | OK | EPG MISSING
-[OK] 山东-白云亭悬崖 | OK | EPG MISSING
+[DOWN] 山东-白云亭悬崖 | DOWN | EPG MISSING
 [OK] 山东-碧霞祠 | OK | EPG MISSING
 [OK] 广东-东莞中心广场 | OK | EPG MISSING
 [OK] 怡然② | OK | EPG MISSING
 [OK] 成都高清 | OK | EPG MISSING
-[OK] 江苏-南京牛首山 | OK | EPG MISSING
+[DOWN] 江苏-南京牛首山 | DOWN | EPG MISSING
 [OK] 江苏-南京玄武湖公园 | OK | EPG MISSING
 [OK] 江苏-徐州云龙湖观景台西 | OK | EPG MISSING
 [OK] 江苏-无锡鼋头渚赏樱阁 | OK | EPG MISSING
 [OK] 河南-八里沟天界山玻璃栈道 | OK | EPG MISSING
 [OK] 河南-八里沟桃花湾瀑布 | OK | EPG MISSING
-[OK] 浙江-乌镇全景 | OK | EPG MISSING
+[DOWN] 浙江-乌镇全景 | DOWN | EPG MISSING
 [OK] 浙江-乌镇蓝印花布 | OK | EPG MISSING
-[OK] 浙江-乌镇西市河 | OK | EPG MISSING
+[DOWN] 浙江-乌镇西市河 | DOWN | EPG MISSING
 [OK] 浙江-乌镇龙形田 | OK | EPG MISSING
 [OK] 浙江-舟山东极岛 | OK | EPG MISSING
 [OK] 湖北-武汉黄鹤楼 | OK | EPG MISSING
@@ -3318,7 +1899,7 @@ Generated: 2026-11-30 06:50 UTC
 [OK] 福建-厦门鼓浪屿 | OK | EPG MISSING
 [OK] 福建-武夷山玉女峰 | OK | EPG MISSING
 [OK] 福建-醉美沙滩翡翠湾 | OK | EPG MISSING
-[OK] 辽宁-沈阳金廊 | OK | EPG MISSING
+[DOWN] 辽宁-沈阳金廊 | DOWN | EPG MISSING
 [OK] 都江堰妃妃 | OK | EPG MISSING
 [OK] 都江堰娅祥 | OK | EPG MISSING
 [OK] 都江堰水秀 | OK | EPG MISSING
@@ -3327,9 +1908,9 @@ Generated: 2026-11-30 06:50 UTC
 [OK] 都江堰高清 | OK | EPG MISSING
 [OK] 黑龙江-雪乡梦幻家园 | OK | EPG MISSING
 
-Total tested: 3290
+Total tested: 1871
 Skipped: 33
-Working: 2981
-Broken: 309
+Working: 1736
+Broken: 135
 EPG OK: 0
-EPG Missing: 3290
+EPG Missing: 1871
