@@ -1,5 +1,5 @@
 Playlist Health Check Report
-Generated: 2026-12-09 10:11 UTC
+Generated: 2026-12-10 13:31 UTC
 
 --- Details ---
 
@@ -28,7 +28,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Rai Sport + HD | OK | EPG MISSING
 [OK] RAI Storia | OK | EPG MISSING
 [OK] RAI Storia | OK | EPG MISSING
-[OK] RAI Sudtirol | OK | EPG MISSING
+[DOWN] RAI Sudtirol | DOWN | EPG MISSING
 [OK] Rai World Premium | OK | EPG MISSING
 [OK] RaiPlay 3 | OK | EPG MISSING
 [OK] Camera dei Deputati (1080p) | OK | EPG MISSING
@@ -77,7 +77,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK]  Rai 3 TGR Veneto | OK | EPG MISSING
 [OK]  Rai 3 TGR Bolzano | OK | EPG MISSING
 [OK]  Rai 3 TGR Trento | OK | EPG MISSING
-[OK]  Rai 3 TGR Südtirol HD | OK | EPG MISSING
+[DOWN]  Rai 3 TGR Südtirol HD | DOWN | EPG MISSING
 [OK]  Rai 3 TGR Friuli Venezia Giulia | OK | EPG MISSING
 [OK]  Rai 3 TGR Furlanija Krajina | OK | EPG MISSING
 [OK]  Rai 3 TGR Emilia-Romagna | OK | EPG MISSING
@@ -228,7 +228,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] R115 | OK | EPG MISSING
 [OK] Radio Parsifal TV | OK | EPG MISSING
 [OK] Rete8 | OK | EPG MISSING
-[DOWN] Rete 8 | DOWN | EPG MISSING
+[OK] Rete 8 | OK | EPG MISSING
 [OK] Rete8 Sport | OK | EPG MISSING
 [OK] Rete 8 Sport | OK | EPG MISSING
 [OK] Rete Tv Italia | OK | EPG MISSING
@@ -360,13 +360,13 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Tele Tricolore | OK | EPG MISSING
 [OK] Tele Liberta' HD | OK | EPG MISSING
 [OK] TeleRomagna | OK | EPG MISSING
-[DOWN] TeleRomagna | DOWN | EPG MISSING
+[OK] TeleRomagna | OK | EPG MISSING
 [OK] Teletricolore Reggio | OK | EPG MISSING
 [OK] TRC Bologna | OK | EPG MISSING
 [OK] TRC Modena | OK | EPG MISSING
 [OK] TR Sport | OK | EPG MISSING
 [OK] Tv Qui Modena | OK | EPG MISSING
-[OK] Videoregione | OK | EPG MISSING
+[DOWN] Videoregione | DOWN | EPG MISSING
 [OK] Videoregione | OK | EPG MISSING
 [SKIP] === Friuli Venezia Giulia=== | Placeholder
 [OK] Rai 3 TGR Friuli-Venezia Giulia | OK | EPG MISSING
@@ -379,15 +379,15 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Radio Piterpan TV | OK | EPG MISSING
 [OK] Radio Punto Zero TV | OK | EPG MISSING
 [OK] Radio Sorriso TV | OK | EPG MISSING
-[DOWN] Ran Friul | DOWN | EPG MISSING
-[DOWN] Ran Germ | DOWN | EPG MISSING
-[DOWN] Ran Network | DOWN | EPG MISSING
+[OK] Ran Friul | OK | EPG MISSING
+[OK] Ran Germ | OK | EPG MISSING
+[OK] Ran Network | OK | EPG MISSING
 [DOWN] Ran News | DOWN | EPG MISSING
-[DOWN] Ran Slo | DOWN | EPG MISSING
+[OK] Ran Slo | OK | EPG MISSING
 [DOWN] Ran Sport | DOWN | EPG MISSING
 [DOWN] Ran Stereo | DOWN | EPG MISSING
 [OK] SuperSix 24 | OK | EPG MISSING
-[DOWN] Tele Alto But | DOWN | EPG MISSING
+[OK] Tele Alto But | OK | EPG MISSING
 [OK] Telechiara | OK | EPG MISSING
 [OK] TeleFriuli | OK | EPG MISSING
 [OK] TeleQuattro | OK | EPG MISSING
@@ -671,8 +671,8 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Wltv | OK | EPG MISSING
 [OK] Zerouno TV | OK | EPG MISSING
 [SKIP] === Toscana=== | Placeholder
-[DOWN] Rai 3 TGR Toscana | DOWN | EPG MISSING
-[OK] 50 Canale | OK | EPG MISSING
+[OK] Rai 3 TGR Toscana | OK | EPG MISSING
+[DOWN] 50 Canale | DOWN | EPG MISSING
 [OK] Amaranto Channel | OK | EPG MISSING
 [DOWN] Antenna 3 Toscana | DOWN | EPG MISSING
 [OK] Business Channel | OK | EPG MISSING
@@ -764,9 +764,9 @@ Generated: 2026-12-09 10:11 UTC
 [DOWN] RSI La1 | DOWN | EPG MISSING
 [DOWN] RSI La2 | DOWN | EPG MISSING
 [OK] --- SPORT --- | OK | EPG MISSING
-[DOWN] beIN SPORTS Xtra | DOWN | EPG MISSING
-[DOWN] beIN SPORTS Xtra en Español | DOWN | EPG MISSING
-[DOWN] CHGO Sports | DOWN | EPG MISSING
+[OK] beIN SPORTS Xtra | OK | EPG MISSING
+[OK] beIN SPORTS Xtra en Español | OK | EPG MISSING
+[OK] CHGO Sports | OK | EPG MISSING
 [OK] Esports Edge | OK | EPG MISSING
 [OK] FOX Sports | OK | EPG MISSING
 [OK] FTF Sports | OK | EPG MISSING
@@ -1277,13 +1277,13 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [DOWN] cam.indikom.ru/2 | DOWN | EPG MISSING
-[DOWN] cam.indikom.ru/9 | DOWN | EPG MISSING
+[OK] cam.indikom.ru/9 | OK | EPG MISSING
 [OK] cam.indikom.ru/26 | OK | EPG MISSING
-[DOWN] cam.indikom.ru/59 | DOWN | EPG MISSING
-[OK] cam.indikom.ru/63 | OK | EPG MISSING
+[OK] cam.indikom.ru/59 | OK | EPG MISSING
+[DOWN] cam.indikom.ru/63 | DOWN | EPG MISSING
 [DOWN] CAMERA PTZ KHÁCH SẠN HẢI TRIỀU ĐÀ NẴNG | DOWN | EPG MISSING
 [OK] Canada | OK | EPG MISSING
-[OK] Canada: Charlottetown | OK | EPG MISSING
+[DOWN] Canada: Charlottetown | DOWN | EPG MISSING
 [OK] Canada: Toronto (Niagara Falls 1) | OK | EPG MISSING
 [OK] Carcavelos - Calhau | OK | EPG MISSING
 [OK] Carcavelos | Calhau | Estática | OK | EPG MISSING
@@ -1404,7 +1404,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Poland 8 | OK | EPG MISSING
 [OK] Poland 11 | OK | EPG MISSING
 [OK] Poland 15 | OK | EPG MISSING
-[DOWN] Poland 20 | DOWN | EPG MISSING
+[OK] Poland 20 | OK | EPG MISSING
 [OK] Poland 21 | OK | EPG MISSING
 [OK] Poland 28 | OK | EPG MISSING
 [OK] Poland 29 | OK | EPG MISSING
@@ -1438,7 +1438,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Praia Grande - Sul | OK | EPG MISSING
 [OK] Praia Sesimbra | OK | EPG MISSING
 [OK] Praia Verde - Castro Marim | OK | EPG MISSING
-[OK] Pre?ov Sun Park | OK | EPG MISSING
+[DOWN] Pre?ov Sun Park | DOWN | EPG MISSING
 [DOWN] Quảng Ngãi | DOWN | EPG MISSING
 [OK] Ribeira D´Ilhas | OK | EPG MISSING
 [OK] Ribeira D´Ilhas | Estática | OK | EPG MISSING
@@ -1486,7 +1486,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] United Kingdom - Manchester City Airport | OK | EPG MISSING
 [OK] United Kingdom - Manchester City Airport | OK | EPG MISSING
 [OK] United Kingdom - Manchester City Airport | OK | EPG MISSING
-[DOWN] USA - Behemoths | DOWN | EPG MISSING
+[OK] USA - Behemoths | OK | EPG MISSING
 [OK] USA - Cage | OK | EPG MISSING
 [OK] USA - Estes Park | OK | EPG MISSING
 [OK] USA - feeder | OK | EPG MISSING
@@ -1571,7 +1571,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Белоярский 3 | OK | EPG MISSING
 [OK] Белоярский 7 | OK | EPG MISSING
 [OK] Верхняя Салда 2 | OK | EPG MISSING
-[OK] Верхняя Салда 4 | OK | EPG MISSING
+[DOWN] Верхняя Салда 4 | DOWN | EPG MISSING
 [OK] Верхняя Салда 6 | OK | EPG MISSING
 [OK] Верхняя Салда 7 | OK | EPG MISSING
 [OK] Вологда 1 | OK | EPG MISSING
@@ -1589,11 +1589,11 @@ Generated: 2026-12-09 10:11 UTC
 [DOWN] Иркутск 2 | DOWN | EPG MISSING
 [OK] Испания 8 | OK | EPG MISSING
 [DOWN] Кингисепп 1 | DOWN | EPG MISSING
-[DOWN] Кингисепп 1 | DOWN | EPG MISSING
-[DOWN] Кингисепп 2 | DOWN | EPG MISSING
+[OK] Кингисепп 1 | OK | EPG MISSING
 [OK] Кингисепп 2 | OK | EPG MISSING
+[DOWN] Кингисепп 2 | DOWN | EPG MISSING
 [OK] Кингисепп 4 | OK | EPG MISSING
-[DOWN] Кингисепп 4 | DOWN | EPG MISSING
+[OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Киржач 1 | OK | EPG MISSING
 [OK] Киржач 2 | OK | EPG MISSING
 [OK] Киржач 3 | OK | EPG MISSING
@@ -1655,7 +1655,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Междуреченск 12 | OK | EPG MISSING
 [OK] Междуреченск 14 | OK | EPG MISSING
 [OK] Междуреченск 16 | OK | EPG MISSING
-[OK] Минусинск 1 | OK | EPG MISSING
+[DOWN] Минусинск 1 | DOWN | EPG MISSING
 [OK] Минусинск 2 | OK | EPG MISSING
 [OK] Мурманск 4 | OK | EPG MISSING
 [OK] Мытищи - МКАД.Выезд | OK | EPG MISSING
@@ -1670,10 +1670,10 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Мытищи - ул.В.Волошиной | OK | EPG MISSING
 [OK] Мытищи - ул.Мира.Дворец Культуры | OK | EPG MISSING
 [OK] Мытищи - ул.Трудовая | OK | EPG MISSING
-[DOWN] Мытищи 1 | DOWN | EPG MISSING
+[OK] Мытищи 1 | OK | EPG MISSING
 [OK] Мытищи 2 | OK | EPG MISSING
 [OK] Мытищи 4 | OK | EPG MISSING
-[DOWN] Мытищи 8 | DOWN | EPG MISSING
+[OK] Мытищи 8 | OK | EPG MISSING
 [OK] Мытищи 9 | OK | EPG MISSING
 [DOWN] Назарово 2 | DOWN | EPG MISSING
 [OK] Назарово 3 | OK | EPG MISSING
@@ -1686,17 +1686,17 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Нелидово 5 | OK | EPG MISSING
 [OK] Нидерланды - Морские котики | OK | EPG MISSING
 [OK] Нидерланды 1 | OK | EPG MISSING
-[DOWN] Нидерланды 3 | DOWN | EPG MISSING
-[DOWN] Нидерланды 10 | DOWN | EPG MISSING
-[DOWN] Нидерланды 11 | DOWN | EPG MISSING
-[DOWN] Нидерланды 13 | DOWN | EPG MISSING
+[OK] Нидерланды 3 | OK | EPG MISSING
+[OK] Нидерланды 10 | OK | EPG MISSING
+[OK] Нидерланды 11 | OK | EPG MISSING
+[OK] Нидерланды 13 | OK | EPG MISSING
 [OK] Нидерланды 16 | OK | EPG MISSING
 [OK] Ноябрьск 13 | OK | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр | DOWN | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр | DOWN | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр 2 | DOWN | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр 2 | DOWN | EPG MISSING
-[DOWN] Одинцово 3 | DOWN | EPG MISSING
+[OK] Одинцово 3 | OK | EPG MISSING
 [OK] Оренбург 1 | OK | EPG MISSING
 [OK] Оренбург 2 | OK | EPG MISSING
 [OK] Оренбург 3 | OK | EPG MISSING
@@ -1727,9 +1727,9 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Польша - Гдыня | OK | EPG MISSING
 [OK] Польша - Гдыня 2 | OK | EPG MISSING
 [OK] Польша - Сопот | OK | EPG MISSING
-[OK] Пушкино | OK | EPG MISSING
+[DOWN] Пушкино | DOWN | EPG MISSING
 [OK] Пушкино 1 | OK | EPG MISSING
-[DOWN] Пушкино 3 | DOWN | EPG MISSING
+[OK] Пушкино 3 | OK | EPG MISSING
 [OK] Пушкино 5 | OK | EPG MISSING
 [OK] Симферополь 7 | OK | EPG MISSING
 [OK] Словакия 1 | OK | EPG MISSING
@@ -1801,7 +1801,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Тверь - Компьютерия 2 | OK | EPG MISSING
 [OK] Тверь - Компьютерия 3 | OK | EPG MISSING
 [OK] Тверь - Компьютерия 4 | OK | EPG MISSING
-[OK] Тверь - Компьютерия 5 | OK | EPG MISSING
+[DOWN] Тверь - Компьютерия 5 | DOWN | EPG MISSING
 [OK] Тольятти 1 | OK | EPG MISSING
 [OK] Тольятти 2 | OK | EPG MISSING
 [OK] Томск - Площадь Южная | OK | EPG MISSING
@@ -1827,7 +1827,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] Улан-Удэ 1 | OK | EPG MISSING
 [OK] Улан-Удэ 1 | OK | EPG MISSING
 [OK] Улан-Удэ 4 | OK | EPG MISSING
-[DOWN] Ульяновск 1 | DOWN | EPG MISSING
+[OK] Ульяновск 1 | OK | EPG MISSING
 [OK] Ульяновск 2 | OK | EPG MISSING
 [OK] Ульяновск 5 | OK | EPG MISSING
 [OK] Ульяновск 6 | OK | EPG MISSING
@@ -1853,10 +1853,10 @@ Generated: 2026-12-09 10:11 UTC
 [OK] 北京-水立方 | OK | EPG MISSING
 [OK] 北京-黄花城水长城01 | OK | EPG MISSING
 [OK] 北京-黄花城水长城02 | OK | EPG MISSING
-[DOWN] 北京-黄花城水长城03 | DOWN | EPG MISSING
+[OK] 北京-黄花城水长城03 | OK | EPG MISSING
 [OK] 大丰麋鹿 | OK | EPG MISSING
 [OK] 安徽-九华山 | OK | EPG MISSING
-[DOWN] 安徽-九华山花台 | DOWN | EPG MISSING
+[OK] 安徽-九华山花台 | OK | EPG MISSING
 [OK] 安徽-宏村南湖 | OK | EPG MISSING
 [OK] 安徽-西递牌坊 | OK | EPG MISSING
 [OK] 安徽-黄山 | OK | EPG MISSING
@@ -1887,7 +1887,7 @@ Generated: 2026-12-09 10:11 UTC
 [OK] 浙江-乌镇西市河 | OK | EPG MISSING
 [OK] 浙江-乌镇龙形田 | OK | EPG MISSING
 [OK] 浙江-舟山东极岛 | OK | EPG MISSING
-[DOWN] 湖北-武汉黄鹤楼 | DOWN | EPG MISSING
+[OK] 湖北-武汉黄鹤楼 | OK | EPG MISSING
 [OK] 湖北-龙王庙 | OK | EPG MISSING
 [OK] 湖南-凤凰古城东关门 | OK | EPG MISSING
 [OK] 湖南-凤凰古城南华山 | OK | EPG MISSING
@@ -1910,7 +1910,7 @@ Generated: 2026-12-09 10:11 UTC
 
 Total tested: 1871
 Skipped: 33
-Working: 1731
-Broken: 140
+Working: 1749
+Broken: 122
 EPG OK: 0
 EPG Missing: 1871
