@@ -1,5 +1,5 @@
 Playlist Health Check Report
-Generated: 2026-12-15 18:48 UTC
+Generated: 2026-12-16 11:16 UTC
 
 --- Details ---
 
@@ -109,8 +109,8 @@ Generated: 2026-12-15 18:48 UTC
 [OK] Food Network | OK | EPG MISSING
 [OK] Gambero Rosso | OK | EPG MISSING
 [SKIP] --- Canali PlusTv --- | Placeholder
-[DOWN] Plus TV Sport | DOWN | EPG MISSING
-[DOWN] Plus TV Motori | DOWN | EPG MISSING
+[OK] Plus TV Sport | OK | EPG MISSING
+[OK] Plus TV Motori | OK | EPG MISSING
 [OK] Plus Tv Cinema | OK | EPG MISSING
 [OK] AGRODOLCE | OK | EPG MISSING
 [OK] STAVOLTA TOCCA A ME | OK | EPG MISSING
@@ -379,10 +379,10 @@ Generated: 2026-12-15 18:48 UTC
 [OK] Radio Piterpan TV | OK | EPG MISSING
 [OK] Radio Punto Zero TV | OK | EPG MISSING
 [OK] Radio Sorriso TV | OK | EPG MISSING
-[DOWN] Ran Friul | DOWN | EPG MISSING
-[DOWN] Ran Germ | DOWN | EPG MISSING
+[OK] Ran Friul | OK | EPG MISSING
+[OK] Ran Germ | OK | EPG MISSING
 [OK] Ran Network | OK | EPG MISSING
-[DOWN] Ran News | DOWN | EPG MISSING
+[OK] Ran News | OK | EPG MISSING
 [OK] Ran Slo | OK | EPG MISSING
 [OK] Ran Sport | OK | EPG MISSING
 [OK] Ran Stereo | OK | EPG MISSING
@@ -672,7 +672,7 @@ Generated: 2026-12-15 18:48 UTC
 [OK] Zerouno TV | OK | EPG MISSING
 [SKIP] === Toscana=== | Placeholder
 [OK] Rai 3 TGR Toscana | OK | EPG MISSING
-[DOWN] 50 Canale | DOWN | EPG MISSING
+[OK] 50 Canale | OK | EPG MISSING
 [OK] Amaranto Channel | OK | EPG MISSING
 [DOWN] Antenna 3 Toscana | DOWN | EPG MISSING
 [OK] Business Channel | OK | EPG MISSING
@@ -765,7 +765,7 @@ Generated: 2026-12-15 18:48 UTC
 [DOWN] RSI La2 | DOWN | EPG MISSING
 [OK] --- SPORT --- | OK | EPG MISSING
 [OK] beIN SPORTS Xtra | OK | EPG MISSING
-[OK] beIN SPORTS Xtra en Español | OK | EPG MISSING
+[DOWN] beIN SPORTS Xtra en Español | DOWN | EPG MISSING
 [OK] CHGO Sports | OK | EPG MISSING
 [OK] Esports Edge | OK | EPG MISSING
 [OK] FOX Sports | OK | EPG MISSING
@@ -777,7 +777,7 @@ Generated: 2026-12-15 18:48 UTC
 [OK] PHLY Sports | OK | EPG MISSING
 [OK] Ryz Sports Network | OK | EPG MISSING
 [OK] Scripps Sports Network | OK | EPG MISSING
-[OK] Speed Sport 1 | OK | EPG MISSING
+[DOWN] Speed Sport 1 | DOWN | EPG MISSING
 [OK] SPORTSGRID | OK | EPG MISSING
 [OK] Women's Sports Network | OK | EPG MISSING
 [OK] Yahoo! Sports Network | OK | EPG MISSING
@@ -1277,7 +1277,7 @@ Generated: 2026-12-15 18:48 UTC
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [OK] cam.indikom.ru/2 | OK | EPG MISSING
-[OK] cam.indikom.ru/9 | OK | EPG MISSING
+[DOWN] cam.indikom.ru/9 | DOWN | EPG MISSING
 [OK] cam.indikom.ru/26 | OK | EPG MISSING
 [OK] cam.indikom.ru/59 | OK | EPG MISSING
 [OK] cam.indikom.ru/63 | OK | EPG MISSING
@@ -1590,7 +1590,7 @@ Generated: 2026-12-15 18:48 UTC
 [OK] Испания 8 | OK | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
-[OK] Кингисепп 2 | OK | EPG MISSING
+[DOWN] Кингисепп 2 | DOWN | EPG MISSING
 [OK] Кингисепп 2 | OK | EPG MISSING
 [OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Кингисепп 4 | OK | EPG MISSING
@@ -1670,9 +1670,9 @@ Generated: 2026-12-15 18:48 UTC
 [OK] Мытищи - ул.В.Волошиной | OK | EPG MISSING
 [OK] Мытищи - ул.Мира.Дворец Культуры | OK | EPG MISSING
 [OK] Мытищи - ул.Трудовая | OK | EPG MISSING
-[OK] Мытищи 1 | OK | EPG MISSING
+[DOWN] Мытищи 1 | DOWN | EPG MISSING
 [OK] Мытищи 2 | OK | EPG MISSING
-[OK] Мытищи 4 | OK | EPG MISSING
+[DOWN] Мытищи 4 | DOWN | EPG MISSING
 [OK] Мытищи 8 | OK | EPG MISSING
 [OK] Мытищи 9 | OK | EPG MISSING
 [DOWN] Назарово 2 | DOWN | EPG MISSING
@@ -1798,11 +1798,11 @@ Generated: 2026-12-15 18:48 UTC
 [OK] США - Рифы | OK | EPG MISSING
 [OK] США - Утконос | OK | EPG MISSING
 [OK] Тверь - Компьютерия 1 | OK | EPG MISSING
-[OK] Тверь - Компьютерия 2 | OK | EPG MISSING
-[OK] Тверь - Компьютерия 3 | OK | EPG MISSING
-[OK] Тверь - Компьютерия 4 | OK | EPG MISSING
+[DOWN] Тверь - Компьютерия 2 | DOWN | EPG MISSING
+[DOWN] Тверь - Компьютерия 3 | DOWN | EPG MISSING
+[DOWN] Тверь - Компьютерия 4 | DOWN | EPG MISSING
 [OK] Тверь - Компьютерия 5 | OK | EPG MISSING
-[OK] Тольятти 1 | OK | EPG MISSING
+[DOWN] Тольятти 1 | DOWN | EPG MISSING
 [OK] Тольятти 2 | OK | EPG MISSING
 [OK] Томск - Площадь Южная | OK | EPG MISSING
 [OK] Томск - Река Томь | OK | EPG MISSING
@@ -1886,7 +1886,7 @@ Generated: 2026-12-15 18:48 UTC
 [OK] 浙江-乌镇蓝印花布 | OK | EPG MISSING
 [OK] 浙江-乌镇西市河 | OK | EPG MISSING
 [OK] 浙江-乌镇龙形田 | OK | EPG MISSING
-[OK] 浙江-舟山东极岛 | OK | EPG MISSING
+[DOWN] 浙江-舟山东极岛 | DOWN | EPG MISSING
 [OK] 湖北-武汉黄鹤楼 | OK | EPG MISSING
 [OK] 湖北-龙王庙 | OK | EPG MISSING
 [OK] 湖南-凤凰古城东关门 | OK | EPG MISSING
@@ -1910,7 +1910,7 @@ Generated: 2026-12-15 18:48 UTC
 
 Total tested: 1871
 Skipped: 33
-Working: 1764
-Broken: 107
+Working: 1759
+Broken: 112
 EPG OK: 0
 EPG Missing: 1871
