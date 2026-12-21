@@ -1,5 +1,5 @@
 Playlist Health Check Report
-Generated: 2026-12-20 03:59 UTC
+Generated: 2026-12-21 04:32 UTC
 
 --- Details ---
 
@@ -337,7 +337,7 @@ Generated: 2026-12-20 03:59 UTC
 [OK] Tv Luna Napoli | OK | EPG MISSING
 [OK] TV7 Benevento | OK | EPG MISSING
 [OK] TV7 | OK | EPG MISSING
-[DOWN] VideoNola | DOWN | EPG MISSING
+[OK] VideoNola | OK | EPG MISSING
 [SKIP] === Emilia Romagna=== | Placeholder
 [OK] Rai 3 TGR Emilia-Romagna | OK | EPG MISSING
 [OK] 7 Gold Sestarete | OK | EPG MISSING
@@ -366,8 +366,8 @@ Generated: 2026-12-20 03:59 UTC
 [OK] TRC Modena | OK | EPG MISSING
 [OK] TR Sport | OK | EPG MISSING
 [OK] Tv Qui Modena | OK | EPG MISSING
-[DOWN] Videoregione | DOWN | EPG MISSING
-[DOWN] Videoregione | DOWN | EPG MISSING
+[OK] Videoregione | OK | EPG MISSING
+[OK] Videoregione | OK | EPG MISSING
 [SKIP] === Friuli Venezia Giulia=== | Placeholder
 [OK] Rai 3 TGR Friuli-Venezia Giulia | OK | EPG MISSING
 [OK] Canale 6 | OK | EPG MISSING
@@ -380,7 +380,7 @@ Generated: 2026-12-20 03:59 UTC
 [OK] Radio Punto Zero TV | OK | EPG MISSING
 [OK] Radio Sorriso TV | OK | EPG MISSING
 [OK] Ran Friul | OK | EPG MISSING
-[DOWN] Ran Germ | DOWN | EPG MISSING
+[OK] Ran Germ | OK | EPG MISSING
 [OK] Ran Network | OK | EPG MISSING
 [OK] Ran News | OK | EPG MISSING
 [OK] Ran Slo | OK | EPG MISSING
@@ -626,8 +626,8 @@ Generated: 2026-12-20 03:59 UTC
 [OK] La3 Marsala (latr3) | OK | EPG MISSING
 [OK] La Tr3 Marsala | OK | EPG MISSING
 [OK] Motori TV | OK | EPG MISSING
-[DOWN] Nuova Tv 1 | DOWN | EPG MISSING
-[DOWN] Nuova Tv 2 | DOWN | EPG MISSING
+[OK] Nuova Tv 1 | OK | EPG MISSING
+[OK] Nuova Tv 2 | OK | EPG MISSING
 [OK] Onda tv | OK | EPG MISSING
 [OK] OndaTV Giovani | OK | EPG MISSING
 [OK] Prima TV | OK | EPG MISSING
@@ -1276,7 +1276,7 @@ Generated: 2026-12-20 03:59 UTC
 [OK] Baía de Cascais | OK | EPG MISSING
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
 [OK] Brazil: Rio (Copacabana Beach) | OK | EPG MISSING
-[DOWN] cam.indikom.ru/2 | DOWN | EPG MISSING
+[OK] cam.indikom.ru/2 | OK | EPG MISSING
 [OK] cam.indikom.ru/9 | OK | EPG MISSING
 [OK] cam.indikom.ru/26 | OK | EPG MISSING
 [OK] cam.indikom.ru/59 | OK | EPG MISSING
@@ -1511,13 +1511,13 @@ Generated: 2026-12-20 03:59 UTC
 [OK] Zambujeira do Mar | OK | EPG MISSING
 [OK] Абакан 1 | OK | EPG MISSING
 [OK] Абакан 2 | OK | EPG MISSING
+[DOWN] Абакан 3 | DOWN | EPG MISSING
 [OK] Абакан 3 | OK | EPG MISSING
-[OK] Абакан 3 | OK | EPG MISSING
-[OK] Абакан 4 | OK | EPG MISSING
+[DOWN] Абакан 4 | DOWN | EPG MISSING
 [OK] Абакан 4 | OK | EPG MISSING
 [DOWN] Абакан 5 | DOWN | EPG MISSING
 [OK] Абакан 5 | OK | EPG MISSING
-[OK] Абакан 6 | OK | EPG MISSING
+[DOWN] Абакан 6 | DOWN | EPG MISSING
 [OK] Абакан 6 | OK | EPG MISSING
 [OK] Абакан 7 | OK | EPG MISSING
 [DOWN] Абакан 8 | DOWN | EPG MISSING
@@ -1557,17 +1557,17 @@ Generated: 2026-12-20 03:59 UTC
 [OK] Белград 2 | OK | EPG MISSING
 [OK] Белград 3 | OK | EPG MISSING
 [OK] Белград 4 | OK | EPG MISSING
-[OK] Белград 5 | OK | EPG MISSING
+[DOWN] Белград 5 | DOWN | EPG MISSING
 [OK] Белград 6 | OK | EPG MISSING
 [OK] Белград 8 | OK | EPG MISSING
 [OK] Белград 9 | OK | EPG MISSING
-[OK] Белград 11 | OK | EPG MISSING
+[DOWN] Белград 11 | DOWN | EPG MISSING
 [OK] Белград 12 | OK | EPG MISSING
 [OK] Белград 13 | OK | EPG MISSING
 [OK] Белград 14 | OK | EPG MISSING
 [OK] Белград 15 | OK | EPG MISSING
 [OK] Белград 16 | OK | EPG MISSING
-[DOWN] Белград 17 | DOWN | EPG MISSING
+[OK] Белград 17 | OK | EPG MISSING
 [OK] Белоярский 3 | OK | EPG MISSING
 [OK] Белоярский 7 | OK | EPG MISSING
 [OK] Верхняя Салда 2 | OK | EPG MISSING
@@ -1588,11 +1588,11 @@ Generated: 2026-12-20 03:59 UTC
 [DOWN] Иркутск 1 | DOWN | EPG MISSING
 [DOWN] Иркутск 2 | DOWN | EPG MISSING
 [OK] Испания 8 | OK | EPG MISSING
-[DOWN] Кингисепп 1 | DOWN | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
-[DOWN] Кингисепп 2 | DOWN | EPG MISSING
+[OK] Кингисепп 1 | OK | EPG MISSING
 [OK] Кингисепп 2 | OK | EPG MISSING
-[DOWN] Кингисепп 4 | DOWN | EPG MISSING
+[OK] Кингисепп 2 | OK | EPG MISSING
+[OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Киржач 1 | OK | EPG MISSING
 [OK] Киржач 2 | OK | EPG MISSING
@@ -1605,17 +1605,17 @@ Generated: 2026-12-20 03:59 UTC
 [DOWN] Красноярск - Бобровый Лог 6 | DOWN | EPG MISSING
 [DOWN] Красноярск - Бобровый Лог 8 | DOWN | EPG MISSING
 [DOWN] Красноярск - Бобровый Лог 9 | DOWN | EPG MISSING
-[OK] Красноярск 5 | OK | EPG MISSING
+[DOWN] Красноярск 5 | DOWN | EPG MISSING
 [OK] Красноярск 8 | OK | EPG MISSING
 [DOWN] Красноярск 10 | DOWN | EPG MISSING
-[OK] Красноярск 12 | OK | EPG MISSING
+[DOWN] Красноярск 12 | DOWN | EPG MISSING
 [OK] Красноярск 15 | OK | EPG MISSING
 [OK] Кузбасс 2 | OK | EPG MISSING
 [OK] Литва - Вильнюс | OK | EPG MISSING
 [OK] Литва - Вильнюс 3 | OK | EPG MISSING
 [OK] Литва - Игналина | OK | EPG MISSING
-[OK] Литва - Каунас | OK | EPG MISSING
-[OK] Литва - Каунас | OK | EPG MISSING
+[DOWN] Литва - Каунас | DOWN | EPG MISSING
+[DOWN] Литва - Каунас | DOWN | EPG MISSING
 [OK] Литва - Кафедральный собор | OK | EPG MISSING
 [OK] Литва - Клайпеда | OK | EPG MISSING
 [OK] Литва - Клайпеда | OK | EPG MISSING
@@ -1670,10 +1670,10 @@ Generated: 2026-12-20 03:59 UTC
 [OK] Мытищи - ул.В.Волошиной | OK | EPG MISSING
 [OK] Мытищи - ул.Мира.Дворец Культуры | OK | EPG MISSING
 [OK] Мытищи - ул.Трудовая | OK | EPG MISSING
-[DOWN] Мытищи 1 | DOWN | EPG MISSING
-[DOWN] Мытищи 2 | DOWN | EPG MISSING
+[OK] Мытищи 1 | OK | EPG MISSING
+[OK] Мытищи 2 | OK | EPG MISSING
 [OK] Мытищи 4 | OK | EPG MISSING
-[DOWN] Мытищи 8 | DOWN | EPG MISSING
+[OK] Мытищи 8 | OK | EPG MISSING
 [OK] Мытищи 9 | OK | EPG MISSING
 [DOWN] Назарово 2 | DOWN | EPG MISSING
 [OK] Назарово 3 | OK | EPG MISSING
@@ -1896,7 +1896,7 @@ Generated: 2026-12-20 03:59 UTC
 [OK] 湖南-张家界将军列队 | OK | EPG MISSING
 [OK] 湖南-张家界水绕四门 | OK | EPG MISSING
 [OK] 湖南-张家界迷魂台 | OK | EPG MISSING
-[DOWN] 福建-厦门鼓浪屿 | DOWN | EPG MISSING
+[OK] 福建-厦门鼓浪屿 | OK | EPG MISSING
 [OK] 福建-武夷山玉女峰 | OK | EPG MISSING
 [OK] 福建-醉美沙滩翡翠湾 | OK | EPG MISSING
 [OK] 辽宁-沈阳金廊 | OK | EPG MISSING
@@ -1910,7 +1910,7 @@ Generated: 2026-12-20 03:59 UTC
 
 Total tested: 1871
 Skipped: 33
-Working: 1751
-Broken: 120
+Working: 1757
+Broken: 114
 EPG OK: 0
 EPG Missing: 1871
