@@ -1,5 +1,5 @@
 Playlist Health Check Report
-Generated: 2026-12-26 04:57 UTC
+Generated: 2026-12-27 04:46 UTC
 
 --- Details ---
 
@@ -369,7 +369,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] TeleRomagna | OK | EPG MISSING
 [OK] Teletricolore Reggio | OK | EPG MISSING
 [OK] TRC Bologna | OK | EPG MISSING
-[DOWN] TRC Modena | DOWN | EPG MISSING
+[OK] TRC Modena | OK | EPG MISSING
 [OK] TR Sport | OK | EPG MISSING
 [OK] Tv Qui Modena | OK | EPG MISSING
 [OK] Videoregione | OK | EPG MISSING
@@ -1345,7 +1345,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Germany - Regensburg | OK | EPG MISSING
 [OK] GOIÂNIA - Morro do Mendanha | OK | EPG MISSING
 [OK] Gr?mitz | OK | EPG MISSING
-[DOWN] Greece - Corfu International Airport | DOWN | EPG MISSING
+[OK] Greece - Corfu International Airport | OK | EPG MISSING
 [OK] Homosassa Springs | OK | EPG MISSING
 [OK] Honey Bees | OK | EPG MISSING
 [OK] Hummingbird Feeder | OK | EPG MISSING
@@ -1394,8 +1394,8 @@ Generated: 2026-12-26 04:57 UTC
 [OK] PL KASPROWYrynek Podg??i | OK | EPG MISSING
 [OK] PL Krakow (PL) | OK | EPG MISSING
 [OK] Poland - Hotel Stok | OK | EPG MISSING
-[DOWN] Poland - Lodz Airport | DOWN | EPG MISSING
-[DOWN] Poland - Lodz Airport | DOWN | EPG MISSING
+[OK] Poland - Lodz Airport | OK | EPG MISSING
+[OK] Poland - Lodz Airport | OK | EPG MISSING
 [OK] Poland - Nowy Sacz Lososina Dolna Airfield | OK | EPG MISSING
 [OK] Poland - Olsztyn | OK | EPG MISSING
 [DOWN] Poland - Slowik Ski | DOWN | EPG MISSING
@@ -1515,7 +1515,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Warnem?nde Am Strom | OK | EPG MISSING
 [OK] Webcamhotelalexander | OK | EPG MISSING
 [OK] Zambujeira do Mar | OK | EPG MISSING
-[OK] Абакан 1 | OK | EPG MISSING
+[DOWN] Абакан 1 | DOWN | EPG MISSING
 [OK] Абакан 2 | OK | EPG MISSING
 [OK] Абакан 3 | OK | EPG MISSING
 [OK] Абакан 3 | OK | EPG MISSING
@@ -1564,7 +1564,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Белград 3 | OK | EPG MISSING
 [OK] Белград 4 | OK | EPG MISSING
 [OK] Белград 5 | OK | EPG MISSING
-[DOWN] Белград 6 | DOWN | EPG MISSING
+[OK] Белград 6 | OK | EPG MISSING
 [OK] Белград 8 | OK | EPG MISSING
 [OK] Белград 9 | OK | EPG MISSING
 [OK] Белград 11 | OK | EPG MISSING
@@ -1578,7 +1578,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Белоярский 7 | OK | EPG MISSING
 [OK] Верхняя Салда 2 | OK | EPG MISSING
 [OK] Верхняя Салда 4 | OK | EPG MISSING
-[OK] Верхняя Салда 6 | OK | EPG MISSING
+[DOWN] Верхняя Салда 6 | DOWN | EPG MISSING
 [OK] Верхняя Салда 7 | OK | EPG MISSING
 [OK] Вологда 1 | OK | EPG MISSING
 [OK] Вологда 2 | OK | EPG MISSING
@@ -1594,10 +1594,10 @@ Generated: 2026-12-26 04:57 UTC
 [DOWN] Иркутск 1 | DOWN | EPG MISSING
 [DOWN] Иркутск 2 | DOWN | EPG MISSING
 [OK] Испания 8 | OK | EPG MISSING
-[DOWN] Кингисепп 1 | DOWN | EPG MISSING
+[OK] Кингисепп 1 | OK | EPG MISSING
 [OK] Кингисепп 1 | OK | EPG MISSING
 [OK] Кингисепп 2 | OK | EPG MISSING
-[DOWN] Кингисепп 2 | DOWN | EPG MISSING
+[OK] Кингисепп 2 | OK | EPG MISSING
 [DOWN] Кингисепп 4 | DOWN | EPG MISSING
 [OK] Кингисепп 4 | OK | EPG MISSING
 [OK] Киржач 1 | OK | EPG MISSING
@@ -1612,7 +1612,7 @@ Generated: 2026-12-26 04:57 UTC
 [DOWN] Красноярск - Бобровый Лог 8 | DOWN | EPG MISSING
 [DOWN] Красноярск - Бобровый Лог 9 | DOWN | EPG MISSING
 [OK] Красноярск 5 | OK | EPG MISSING
-[OK] Красноярск 8 | OK | EPG MISSING
+[DOWN] Красноярск 8 | DOWN | EPG MISSING
 [DOWN] Красноярск 10 | DOWN | EPG MISSING
 [OK] Красноярск 12 | OK | EPG MISSING
 [OK] Красноярск 15 | OK | EPG MISSING
@@ -1692,10 +1692,10 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Нелидово 5 | OK | EPG MISSING
 [OK] Нидерланды - Морские котики | OK | EPG MISSING
 [OK] Нидерланды 1 | OK | EPG MISSING
-[OK] Нидерланды 3 | OK | EPG MISSING
-[OK] Нидерланды 10 | OK | EPG MISSING
-[OK] Нидерланды 11 | OK | EPG MISSING
-[OK] Нидерланды 13 | OK | EPG MISSING
+[DOWN] Нидерланды 3 | DOWN | EPG MISSING
+[DOWN] Нидерланды 10 | DOWN | EPG MISSING
+[DOWN] Нидерланды 11 | DOWN | EPG MISSING
+[DOWN] Нидерланды 13 | DOWN | EPG MISSING
 [OK] Нидерланды 16 | OK | EPG MISSING
 [OK] Ноябрьск 13 | OK | EPG MISSING
 [DOWN] Нур-Султан - ТРЦ Хан Шатыр | DOWN | EPG MISSING
@@ -1733,9 +1733,9 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Польша - Гдыня | OK | EPG MISSING
 [OK] Польша - Гдыня 2 | OK | EPG MISSING
 [OK] Польша - Сопот | OK | EPG MISSING
-[OK] Пушкино | OK | EPG MISSING
+[DOWN] Пушкино | DOWN | EPG MISSING
 [OK] Пушкино 1 | OK | EPG MISSING
-[OK] Пушкино 3 | OK | EPG MISSING
+[DOWN] Пушкино 3 | DOWN | EPG MISSING
 [OK] Пушкино 5 | OK | EPG MISSING
 [OK] Симферополь 7 | OK | EPG MISSING
 [OK] Словакия 1 | OK | EPG MISSING
@@ -1830,7 +1830,7 @@ Generated: 2026-12-26 04:57 UTC
 [DOWN] Турция 6 | DOWN | EPG MISSING
 [OK] Турция 12 | OK | EPG MISSING
 [OK] Турция 13 | OK | EPG MISSING
-[OK] Улан-Удэ 1 | OK | EPG MISSING
+[DOWN] Улан-Удэ 1 | DOWN | EPG MISSING
 [OK] Улан-Удэ 1 | OK | EPG MISSING
 [OK] Улан-Удэ 4 | OK | EPG MISSING
 [OK] Ульяновск 1 | OK | EPG MISSING
@@ -1847,7 +1847,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] Чехия - Аэропорт | OK | EPG MISSING
 [OK] Чехия - Аэропорт | OK | EPG MISSING
 [OK] Чехия - Бегемоты | OK | EPG MISSING
-[DOWN] Чехия - Белые медведи | DOWN | EPG MISSING
+[OK] Чехия - Белые медведи | OK | EPG MISSING
 [DOWN] Чехия - Ж/д вокзал Яромерж | DOWN | EPG MISSING
 [DOWN] Чехия - Прага | DOWN | EPG MISSING
 [OK] Шарыпово | OK | EPG MISSING
@@ -1882,7 +1882,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] 广东-东莞中心广场 | OK | EPG MISSING
 [OK] 怡然② | OK | EPG MISSING
 [OK] 成都高清 | OK | EPG MISSING
-[OK] 江苏-南京牛首山 | OK | EPG MISSING
+[DOWN] 江苏-南京牛首山 | DOWN | EPG MISSING
 [OK] 江苏-南京玄武湖公园 | OK | EPG MISSING
 [OK] 江苏-徐州云龙湖观景台西 | OK | EPG MISSING
 [OK] 江苏-无锡鼋头渚赏樱阁 | OK | EPG MISSING
@@ -1900,7 +1900,7 @@ Generated: 2026-12-26 04:57 UTC
 [OK] 湖南-天门山西线玻璃栈道 | OK | EPG MISSING
 [OK] 湖南-宝峰湖 | OK | EPG MISSING
 [OK] 湖南-张家界将军列队 | OK | EPG MISSING
-[OK] 湖南-张家界水绕四门 | OK | EPG MISSING
+[DOWN] 湖南-张家界水绕四门 | DOWN | EPG MISSING
 [OK] 湖南-张家界迷魂台 | OK | EPG MISSING
 [OK] 福建-厦门鼓浪屿 | OK | EPG MISSING
 [OK] 福建-武夷山玉女峰 | OK | EPG MISSING
@@ -1916,7 +1916,7 @@ Generated: 2026-12-26 04:57 UTC
 
 Total tested: 1877
 Skipped: 33
-Working: 1759
-Broken: 118
+Working: 1755
+Broken: 122
 EPG OK: 0
 EPG Missing: 1877
